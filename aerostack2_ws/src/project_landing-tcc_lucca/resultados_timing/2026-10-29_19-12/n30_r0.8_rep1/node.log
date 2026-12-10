@@ -1,0 +1,52 @@
+[INFO] [1793301910.283689665] [candidate_generation_node]: Inscrito em /x500_px4/sensor_measurements/livox_avia/points, publicando candidatos em /perception/landing_candidates/points. voxel_size=0.06m, normal_search_radius=0.5m, max_inclination=15.0 graus.
+[WARN] [1793301910.346803599] [candidate_generation_node]: TF nao disponivel ainda: "earth" passed to lookupTransform argument target_frame does not exist. 
+[INFO] [1793301911.189654856] [candidate_generation_node]: 126 pontos apos voxel -> 126 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[WARN] [1793301911.211866250] [candidate_generation_node]: 30 candidatos descartados por estarem fora do cenario de teste (limite ±12.0m)
+[INFO] [1793301911.212519185] [candidate_generation_node]: 0 candidatos validos
+[INFO] [1793301913.193680489] [candidate_generation_node]: 129 pontos apos voxel -> 129 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793301913.338517199] [candidate_generation_node]: 0 candidatos validos
+[INFO] [1793301915.364500937] [candidate_generation_node]: 116 pontos apos voxel -> 116 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793301915.382936363] [candidate_generation_node]: 0 candidatos validos
+[WARN] [1793301916.222510856] [candidate_generation_node]: 30 candidatos descartados por estarem fora do cenario de teste (limite ±12.0m)
+[INFO] [1793301917.592545047] [candidate_generation_node]: 127 pontos apos voxel -> 127 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793301917.619165910] [candidate_generation_node]: 0 candidatos validos
+[INFO] [1793301919.832147119] [candidate_generation_node]: 120 pontos apos voxel -> 120 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793301919.849757210] [candidate_generation_node]: 0 candidatos validos
+[WARN] [1793301920.049790968] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 808.100000 but the latest data is at time 808.080000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[WARN] [1793301921.384039378] [candidate_generation_node]: 30 candidatos descartados por estarem fora do cenario de teste (limite ±12.0m)
+[INFO] [1793301921.888619843] [candidate_generation_node]: 123 pontos apos voxel -> 123 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793301921.909104209] [candidate_generation_node]: 0 candidatos validos
+[INFO] [1793301923.928596867] [candidate_generation_node]: 134 pontos apos voxel -> 134 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793301923.950134215] [candidate_generation_node]: 0 candidatos validos
+[WARN] [1793301924.411444372] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 812.100000 but the latest data is at time 812.064000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793301924.659803305] [candidate_generation_node]: known_areas resetado (0 areas descartadas)
+[INFO] [1793301926.009941335] [candidate_generation_node]: 118 pontos apos voxel -> 118 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793301926.041924516] [candidate_generation_node]: 0 candidatos validos
+[WARN] [1793301926.540812840] [candidate_generation_node]: 30 candidatos descartados por estarem fora do cenario de teste (limite ±12.0m)
+[WARN] [1793301927.294709845] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 814.800000 but the latest data is at time 814.776000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793301928.099059024] [candidate_generation_node]: 126 pontos apos voxel -> 126 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793301928.109141168] [candidate_generation_node]: 0 candidatos validos
+[WARN] [1793301930.046673994] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 817.500000 but the latest data is at time 817.488000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793301930.466851367] [candidate_generation_node]: 128 pontos apos voxel -> 128 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793301930.483302266] [candidate_generation_node]: 0 candidatos validos
+[WARN] [1793301931.608338009] [candidate_generation_node]: 30 candidatos descartados por estarem fora do cenario de teste (limite ±12.0m)
+[INFO] [1793301932.530564012] [candidate_generation_node]: 129 pontos apos voxel -> 129 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793301932.554289794] [candidate_generation_node]: 0 candidatos validos
+[WARN] [1793301933.853729158] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 820.900000 but the latest data is at time 820.860000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793301934.660014300] [candidate_generation_node]: 131 pontos apos voxel -> 131 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793301934.681619789] [candidate_generation_node]: 0 candidatos validos
+[WARN] [1793301936.613821010] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 823.600000 but the latest data is at time 823.584000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793301936.711653968] [candidate_generation_node]: 119 pontos apos voxel -> 119 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[WARN] [1793301936.723567484] [candidate_generation_node]: 30 candidatos descartados por estarem fora do cenario de teste (limite ±12.0m)
+[INFO] [1793301936.724670222] [candidate_generation_node]: 0 candidatos validos
+[INFO] [1793301938.802281764] [candidate_generation_node]: 126 pontos apos voxel -> 126 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793301938.813225992] [candidate_generation_node]: 0 candidatos validos
+[INFO] [1793301940.880628356] [candidate_generation_node]: 133 pontos apos voxel -> 133 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793301940.918434752] [candidate_generation_node]: 0 candidatos validos
+[WARN] [1793301940.962223462] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 827.800000 but the latest data is at time 827.748000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[WARN] [1793301941.800057761] [candidate_generation_node]: 30 candidatos descartados por estarem fora do cenario de teste (limite ±12.0m)
+[INFO] [1793301943.050463403] [candidate_generation_node]: 122 pontos apos voxel -> 122 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793301943.081887091] [candidate_generation_node]: 0 candidatos validos
+[INFO] [1793301945.147414816] [candidate_generation_node]: 114 pontos apos voxel -> 114 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793301945.171235386] [candidate_generation_node]: 0 candidatos validos
+[WARN] [1793301946.242141052] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 832.900000 but the latest data is at time 832.896000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]

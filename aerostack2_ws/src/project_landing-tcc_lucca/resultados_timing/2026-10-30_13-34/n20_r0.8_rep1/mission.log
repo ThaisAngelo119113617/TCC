@@ -1,0 +1,14 @@
+[INFO] [1793367559.350989576] [x500_px4.x500_px4_interface]: Starting x500_px4
+[INFO] [1793367559.948399175] [x500_px4.x500_px4_interface]: x500_px4 interface initialized
+[WARN] [1793367561.108570174] [x500_px4.x500_px4_interface]: LandBehavior Not Available
+[ERROR] [1793367564.765401215] [x500_px4.x500_px4_interface]: Service returned failure
+[WARN] [1793367566.072690209] [x500_px4.x500_px4_interface]: Goal Rejected
+[WARN] [1793367569.253396125] [x500_px4.x500_px4_interface]: Trajectory generator service not found
+[DEBUG] [1793367569.275497379] [x500_px4.x500_px4_interface]: Instance of motion reference with /x500_px4 node created
+[DEBUG] [1793367569.281306150] [x500_px4.x500_px4_interface]: Instance of motion reference with /x500_px4 node already exists
+[DEBUG] [1793367569.285163901] [x500_px4.x500_px4_interface]: Instance of motion reference with /x500_px4 node already exists
+[DEBUG] [1793367569.290502851] [x500_px4.x500_px4_interface]: Instance of motion reference with /x500_px4 node already exists
+[WARN] [1793367570.502072491] [x500_px4.x500_px4_interface]: Goal Rejected
+[DEBUG] [1793367572.652755021] [x500_px4.x500_px4_interface]: Set control mode success
+[DEBUG] [1793367752.498492310] [x500_px4.x500_px4_interface]: Set control mode success
+[INFO] [1793367752.500227496] [x500_px4.x500_px4_interface]: Hover sent

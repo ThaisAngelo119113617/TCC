@@ -1,0 +1,14 @@
+[INFO] [1793301913.414003968] [x500_px4.x500_px4_interface]: Starting x500_px4
+[INFO] [1793301913.982302508] [x500_px4.x500_px4_interface]: x500_px4 interface initialized
+[WARN] [1793301915.040591376] [x500_px4.x500_px4_interface]: TakeoffBehavior Not Available
+[WARN] [1793301916.347113105] [x500_px4.x500_px4_interface]: LandBehavior Not Available
+[ERROR] [1793301918.252469789] [x500_px4.x500_px4_interface]: Service returned failure
+[ERROR] [1793301920.034150962] [x500_px4.x500_px4_interface]: Service returned failure
+[WARN] [1793301921.337597809] [x500_px4.x500_px4_interface]: Goal Rejected
+[WARN] [1793301924.561372128] [x500_px4.x500_px4_interface]: Trajectory generator service not found
+[DEBUG] [1793301924.603416027] [x500_px4.x500_px4_interface]: Instance of motion reference with /x500_px4 node created
+[DEBUG] [1793301924.620326112] [x500_px4.x500_px4_interface]: Instance of motion reference with /x500_px4 node already exists
+[DEBUG] [1793301924.629675400] [x500_px4.x500_px4_interface]: Instance of motion reference with /x500_px4 node already exists
+[DEBUG] [1793301924.635469758] [x500_px4.x500_px4_interface]: Instance of motion reference with /x500_px4 node already exists
+[WARN] [1793301925.763430659] [x500_px4.x500_px4_interface]: Goal Rejected
+[DEBUG] [1793301927.828251340] [x500_px4.x500_px4_interface]: Set control mode success

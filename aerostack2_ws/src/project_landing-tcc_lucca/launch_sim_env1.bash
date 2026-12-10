@@ -8,6 +8,7 @@
 #   ./launch_sim_simples.bash
 
 simulation_config="config/world_env1_grama.yaml"
+simulation_config="config/world_tres_areas_diferentes.yaml"
 
 drones_namespace_comma=$(python3 utils/get_drones.py -p "${simulation_config}" --sep ',')
 IFS=',' read -r -a drone_namespaces <<< "$drones_namespace_comma"

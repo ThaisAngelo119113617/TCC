@@ -1,0 +1,46 @@
+--- a/aerostack2_ws/src/project_landing-tcc_lucca/candidate_generation.py
++++ b/aerostack2_ws/src/project_landing-tcc_lucca/candidate_generation.py
+@@ -202,7 +202,7 @@
+                 'n_raw', 'n_voxel', 'n_coarse', 'coarse_ms',
+                 'kdtree_ms', 'pca_loop_ms', 'n_pca_iter',
+                 'n_sampled', 'n_none', 'n_rough_rej', 'n_accepted', 'n_accepted_in_bounds',
+-                'n_known', 'n_confirmed', 'frame_total_ms'])
++                'n_known', 'n_confirmed', 'frame_total_ms', 'pre_ms', 'post_ms'])
+ 
+         if debug_csv_path:
+             import csv
+@@ -215,6 +215,7 @@
+     def cloud_callback(self, msg: PointCloud2) -> None:
+         """Wrapper: mede o tempo total do quadro e grava uma linha no CSV de timing."""
+         t_cb = time.perf_counter()
++        self._t_cb = t_cb
+         self._frame = {}
+         self._process_cloud(msg)
+         f = self._frame
+@@ -224,6 +225,7 @@
+         pos = self.current_position
+         px, py = (float(pos[0]), float(pos[1])) if pos is not None else (float('nan'), float('nan'))
+         n_conf = sum(1 for a in self.known_areas.values() if a['confirmations'] >= 10)
++        total_ms = (time.perf_counter() - t_cb) * 1000.0
+         self.timing_csv.writerow([
+             time.time() - self.t_start, self.n_search_points, f['downsample_ms'], f['pca_ms'],
+             time.time() - self.t_reset, px, py, self.r_max,
+@@ -231,7 +233,8 @@
+             g['kdtree_ms'], g['pca_loop_ms'], g['n_pca_iter'],
+             g['n_sampled'], g['n_none'], g['n_rough_rej'], g['n_accepted'],
+             f.get('n_accepted_in_bounds', 0),
+-            len(self.known_areas), n_conf, (time.perf_counter() - t_cb) * 1000.0])
++            len(self.known_areas), n_conf, total_ms,
++            f['pre_ms'], max(0.0, total_ms - f['pre_ms'] - f['downsample_ms'] - f['coarse_ms'] - f['pca_ms'])])
+         self.timing_csv_file.flush()
+ 
+     def _process_cloud(self, msg: PointCloud2) -> None:
+@@ -267,6 +270,8 @@
+         pcd = o3d.geometry.PointCloud()
+         pcd.points = o3d.utility.Vector3dVector(points_world)
+ 
++        self._frame['pre_ms'] = (time.perf_counter() - self._t_cb) * 1000.0  # TF + conversao + transformacao + filtro de validade
++
+         # 1. Voxel Grid downsampling
+         # pcd_down = pcd.voxel_down_sample(voxel_size=self.voxel_size)
+         t0 = time.perf_counter()

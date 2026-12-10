@@ -1,0 +1,37 @@
+{
+  "config": "n20_r0.8",
+  "n_search_points": 20,
+  "r_max": 0.8,
+  "rep": 1,
+  "random_seed": 42,
+  "inicio": "2026-10-29T19:16:54",
+  "git": "2662087 (candidate_generation.py modificado)",
+  "host": "thais-Inspiron-15-3530",
+  "cpus": 12,
+  "limite_cenario": 12.0,
+  "node_cmd": [
+    "/usr/bin/python3",
+    "candidate_generation.py",
+    "--ros-args",
+    "-p",
+    "n_search_points:=20",
+    "-p",
+    "r_max:=0.8",
+    "-p",
+    "random_seed:=42",
+    "-p",
+    "limite_cenario:=12.0",
+    "-p",
+    "timing_csv_path:=/home/developer/aerostack2_ws/src/aerostack2_ws/src/project_landing-tcc_lucca/resultados_timing/2026-10-29_19-12/n20_r0.8_rep1/timing.csv",
+    "-p",
+    "history_csv_path:=/home/developer/aerostack2_ws/src/aerostack2_ws/src/project_landing-tcc_lucca/resultados_timing/2026-10-29_19-12/n20_r0.8_rep1/history_areas.csv"
+  ],
+  "mission_cmd": [
+    "/usr/bin/python3",
+    "missao_hipotrocoide_pi.py"
+  ],
+  "duracao_s": 485.1,
+  "n_linhas_timing": 3382,
+  "status": "timeout_missao",
+  "fim": "2026-10-29T19:24:59"
+}

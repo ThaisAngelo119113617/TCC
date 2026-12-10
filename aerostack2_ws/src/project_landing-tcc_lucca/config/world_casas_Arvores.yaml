@@ -1,0 +1,108 @@
+# Cenario simples "realista" para medir tempo do pipeline (analogo ao Ambiente I de Loureiro et al. 2021).
+# Objetos espalhados em ~+-10 m; altura maxima 4.0 m (voo a 5 m). Rode o no de percepcao com limite_cenario:=12.0
+world_name: default
+origin: {latitude: -22.8627458, longitude: -43.2297722, altitude: 2}
+drones:
+- model_type: x500
+  model_name: x500_px4
+  flight_time: 60
+  xyz: [0.0, 0.0, 0.3]
+  payload:
+  - {model_type: gps, model_name: gps}
+  - model_type: hd_camera
+    model_name: hd_camera
+    xyz: [0.0, 0.04, -0.045]
+    rpy: [0.0, 1.5707, 0.0]
+  - model_type: lidar_3d
+    model_name: livox_avia
+    xyz: [-0.04, 0.0, -0.045]
+    rpy: [0.0, 1.5707, 0.0]
+objects:
+- model_name: casa_a_1
+  model_type: casa_a
+  xyz: [-7.0, 5.5, 0.0]
+  rpy: [0.0, 0.0, 0.2]
+- model_name: casa_b_1
+  model_type: casa_b
+  xyz: [7.5, -5.0, 0.0]
+  rpy: [0.0, 0.0, -0.5]
+- model_name: galpao_obstacle_1
+  model_type: galpao_obstacle
+  xyz: [-6.5, -7.0, 0.0]
+  rpy: [0.0, 0.0, 1.4]
+# - model_name: arvore_grande_1
+#   model_type: arvore_grande
+#   xyz: [-1.5, 9.0, 0.0]
+#   rpy: [0.0, 0.0, -1.05]
+- model_name: arvore_grande_2
+  model_type: arvore_grande
+  xyz: [3.5, 7.0, 0.0]
+  rpy: [0.0, 0.0, 2.45]
+# - model_name: arvore_grande_3
+#   model_type: arvore_grande
+#   xyz: [9.5, 3.0, 0.0]
+#   rpy: [0.0, 0.0, 6.65]
+- model_name: arvore_grande_4
+  model_type: arvore_grande
+  xyz: [-10.0, -1.5, 0.0]
+  rpy: [0.0, 0.0, -7.0]
+- model_name: arvore_grande_5
+  model_type: arvore_grande
+  xyz: [1.0, -9.0, 0.0]
+  rpy: [0.0, 0.0, 0.7]
+# - model_name: arvore_grande_6
+#   model_type: arvore_grande
+#   xyz: [5.0, -10.0, 0.0]
+#   rpy: [0.0, 0.0, 3.5]
+- model_name: arvore_media_1
+  model_type: arvore_media
+  xyz: [1.5, 3.5, 0.0]
+  rpy: [0.0, 0.0, 3.15]
+- model_name: arvore_media_2
+  model_type: arvore_media
+  xyz: [-3.0, -3.0, 0.0]
+  rpy: [0.0, 0.0, -2.7]
+- model_name: arvore_media_3
+  model_type: arvore_media
+  xyz: [6.5, 5.0, 0.0]
+  rpy: [0.0, 0.0, 4.5]
+# - model_name: arvore_media_4
+#   model_type: arvore_media
+#   xyz: [-3.5, 0.5, 0.0]
+#   rpy: [0.0, 0.0, 0.45]
+- model_name: arvore_media_5
+  model_type: arvore_media
+  xyz: [3.5, -1.0, 0.0]
+  rpy: [0.0, 0.0, -0.9]
+# - model_name: arbusto_1
+#   model_type: arbusto
+#   xyz: [-1.5, 1.5, 0.0]
+#   rpy: [0.0, 0.0, -1.5]
+# - model_name: arbusto_2
+  model_type: arbusto
+  xyz: [2.5, -3.5, 0.0]
+  rpy: [0.0, 0.0, 2.5]
+# - model_name: arbusto_3
+#   model_type: arbusto
+#   xyz: [-0.5, -6.0, 0.0]
+#   rpy: [0.0, 0.0, -0.5]
+- model_name: arbusto_4
+  model_type: arbusto
+  xyz: [5.0, 2.0, 0.0]
+  rpy: [0.0, 0.0, 5.0]
+# - model_name: arbusto_5
+#   model_type: arbusto
+#   xyz: [8.0, 0.0, 0.0]
+#   rpy: [0.0, 0.0, 8.0]
+# - model_name: arbusto_6
+#   model_type: arbusto
+#   xyz: [4.5, 9.5, 0.0]
+#   rpy: [0.0, 0.0, 4.5]
+- model_name: pedra_1
+  model_type: pedra
+  xyz: [-0.5, -2.5, 0.0]
+  rpy: [0.0, 0.0, 0.0]
+- model_name: pedra_2
+  model_type: pedra
+  xyz: [-2.5, -9.0, 0.0]
+  rpy: [0.0, 0.0, 0.0]

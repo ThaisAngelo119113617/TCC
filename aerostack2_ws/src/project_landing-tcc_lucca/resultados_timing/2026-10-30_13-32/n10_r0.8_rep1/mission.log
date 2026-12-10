@@ -1,0 +1,15 @@
+[INFO] [1793367166.407524520] [x500_px4.x500_px4_interface]: Starting x500_px4
+[INFO] [1793367166.937765011] [x500_px4.x500_px4_interface]: x500_px4 interface initialized
+[WARN] [1793367167.988822381] [x500_px4.x500_px4_interface]: TakeoffBehavior Not Available
+[WARN] [1793367168.999536668] [x500_px4.x500_px4_interface]: GoToBehavior Not Available
+[WARN] [1793367170.018104734] [x500_px4.x500_px4_interface]: FollowPathBehavior Not Available
+[WARN] [1793367171.037534841] [x500_px4.x500_px4_interface]: LandBehavior Not Available
+[SimpleMission] Inicializando ROS2 e conectando ao drone "x500_px4"...
+Traceback (most recent call last):
+  File "/home/developer/aerostack2_ws/src/aerostack2_ws/src/project_landing-tcc_lucca/missao_hipotrocoide_pi.py", line 193, in <module>
+    main()
+  File "/home/developer/aerostack2_ws/src/aerostack2_ws/src/project_landing-tcc_lucca/missao_hipotrocoide_pi.py", line 100, in main
+    with SimpleMission(DRONE_NAMESPACE) as mission:
+  File "/home/developer/aerostack2_ws/src/aerostack2_ws/src/project_landing-tcc_lucca/mission_base.py", line 58, in __enter__
+    sleep(1.0)  # da um tempo pro DroneInterface receber a primeira pose
+KeyboardInterrupt

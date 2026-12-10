@@ -1,0 +1,23 @@
+<?xml version="1.0" ?>
+<sdf version="1.9">
+<model name="casa_b">
+<static>true</static>
+<link name="link">
+<visual name="paredes_v"><pose>0 0 1.25 0 0 0</pose><geometry><box><size>5.000 4.500 2.500</size></box></geometry><material><ambient>0.9 0.9 0.87 1</ambient><diffuse>0.9 0.9 0.87 1</diffuse></material></visual>
+<collision name="paredes_c"><pose>0 0 1.25 0 0 0</pose><geometry><box><size>5.000 4.500 2.500</size></box></geometry></collision>
+<visual name="telhado_p_v"><pose>0 1.275 2.955 -0.4363 0 0</pose><geometry><box><size>5.600 2.814 0.120</size></box></geometry><material><ambient>0.3 0.3 0.33 1</ambient><diffuse>0.3 0.3 0.33 1</diffuse></material></visual>
+<collision name="telhado_p_c"><pose>0 1.275 2.955 -0.4363 0 0</pose><geometry><box><size>5.600 2.814 0.120</size></box></geometry></collision>
+<visual name="telhado_n_v"><pose>0 -1.275 2.955 0.4363 0 0</pose><geometry><box><size>5.600 2.814 0.120</size></box></geometry><material><ambient>0.3 0.3 0.33 1</ambient><diffuse>0.3 0.3 0.33 1</diffuse></material></visual>
+<collision name="telhado_n_c"><pose>0 -1.275 2.955 0.4363 0 0</pose><geometry><box><size>5.600 2.814 0.120</size></box></geometry></collision>
+<visual name="empena-1_0_v"><pose>-2.425 0 2.675 0 0 0</pose><geometry><box><size>0.150 3.750 0.350</size></box></geometry><material><ambient>0.9 0.9 0.87 1</ambient><diffuse>0.9 0.9 0.87 1</diffuse></material></visual>
+<visual name="empena-1_1_v"><pose>-2.425 0 3.025 0 0 0</pose><geometry><box><size>0.150 2.250 0.350</size></box></geometry><material><ambient>0.9 0.9 0.87 1</ambient><diffuse>0.9 0.9 0.87 1</diffuse></material></visual>
+<visual name="empena-1_2_v"><pose>-2.425 0 3.374 0 0 0</pose><geometry><box><size>0.150 0.750 0.350</size></box></geometry><material><ambient>0.9 0.9 0.87 1</ambient><diffuse>0.9 0.9 0.87 1</diffuse></material></visual>
+<visual name="empena1_0_v"><pose>2.425 0 2.675 0 0 0</pose><geometry><box><size>0.150 3.750 0.350</size></box></geometry><material><ambient>0.9 0.9 0.87 1</ambient><diffuse>0.9 0.9 0.87 1</diffuse></material></visual>
+<visual name="empena1_1_v"><pose>2.425 0 3.025 0 0 0</pose><geometry><box><size>0.150 2.250 0.350</size></box></geometry><material><ambient>0.9 0.9 0.87 1</ambient><diffuse>0.9 0.9 0.87 1</diffuse></material></visual>
+<visual name="empena1_2_v"><pose>2.425 0 3.374 0 0 0</pose><geometry><box><size>0.150 0.750 0.350</size></box></geometry><material><ambient>0.9 0.9 0.87 1</ambient><diffuse>0.9 0.9 0.87 1</diffuse></material></visual>
+<visual name="porta_v"><pose>-1.250 -2.280 1.0 0 0 0</pose><geometry><box><size>1.000 0.060 2.000</size></box></geometry><material><ambient>0.3 0.3 0.3 1</ambient><diffuse>0.3 0.3 0.3 1</diffuse></material></visual>
+<visual name="janela0_v"><pose>0.500 -2.280 1.5 0 0 0</pose><geometry><box><size>0.900 0.060 0.900</size></box></geometry><material><ambient>0.45 0.55 0.65 1</ambient><diffuse>0.45 0.55 0.65 1</diffuse></material></visual>
+<visual name="janela1_v"><pose>1.650 -2.280 1.5 0 0 0</pose><geometry><box><size>0.900 0.060 0.900</size></box></geometry><material><ambient>0.45 0.55 0.65 1</ambient><diffuse>0.45 0.55 0.65 1</diffuse></material></visual>
+</link>
+</model>
+</sdf>

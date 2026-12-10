@@ -1,0 +1,542 @@
+[INFO] [1793371835.857564522] [candidate_generation_node]: Inscrito em /x500_px4/sensor_measurements/livox_avia/points, publicando candidatos em /perception/landing_candidates/points. voxel_size=0.06m, normal_search_radius=0.5m, max_inclination=15.0 graus.
+[INFO] [1793371837.664784483] [candidate_generation_node]: 120 pontos apos voxel -> 120 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371837.713592758] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 2.3 graus
+[INFO] [1793371837.729764139] [candidate_generation_node]: MELHOR AREA (id=0, 1 conhecidas): (-0.04, -0.01, -0.02) raio=0.70m score=0.863 confirmacoes=100
+[INFO] [1793371837.731549186] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=1 | areas_confirmadas(>=10)=1
+[WARN] [1793371837.768393897] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 27.900000 but the latest data is at time 27.876000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371839.759540093] [candidate_generation_node]: 103 pontos apos voxel -> 103 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371839.790743670] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 1.8 graus
+[INFO] [1793371839.803961431] [candidate_generation_node]: MELHOR AREA (id=0, 1 conhecidas): (-0.04, 0.00, -0.01) raio=0.70m score=0.876 confirmacoes=900
+[WARN] [1793371840.155197348] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 30.200000 but the latest data is at time 30.132000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371840.887269561] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=1 | areas_confirmadas(>=10)=1
+[INFO] [1793371841.844483055] [candidate_generation_node]: 113 pontos apos voxel -> 113 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371841.910571941] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 2.8 graus
+[INFO] [1793371841.934163089] [candidate_generation_node]: MELHOR AREA (id=0, 1 conhecidas): (-0.04, 0.00, -0.02) raio=0.70m score=0.881 confirmacoes=1900
+[WARN] [1793371842.245139673] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 32.200000 but the latest data is at time 32.160000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371844.181702174] [candidate_generation_node]: 110 pontos apos voxel -> 110 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371844.234047882] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 1.2 graus
+[INFO] [1793371844.251584739] [candidate_generation_node]: MELHOR AREA (id=0, 1 conhecidas): (-0.10, 0.00, -0.01) raio=0.70m score=0.896 confirmacoes=2700
+[INFO] [1793371844.253007054] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=1 | areas_confirmadas(>=10)=1
+[WARN] [1793371844.393213009] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 34.300000 but the latest data is at time 34.236000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371846.450343115] [candidate_generation_node]: 389 pontos apos voxel -> 389 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371846.487853637] [candidate_generation_node]: 96/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.6 graus
+[INFO] [1793371846.498131780] [candidate_generation_node]: MELHOR AREA (id=0, 1 conhecidas): (-0.10, 0.00, -0.01) raio=0.70m score=0.896 confirmacoes=3696
+[WARN] [1793371846.771934397] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 36.600000 but the latest data is at time 36.528000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371847.368346464] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=2 | areas_confirmadas(>=10)=1
+[INFO] [1793371848.600190244] [candidate_generation_node]: 2761 pontos apos voxel -> 1602 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371848.645677014] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371848.659384291] [candidate_generation_node]: MELHOR AREA (id=0, 8 conhecidas): (0.50, 0.67, 0.01) raio=0.70m score=0.919 confirmacoes=4570
+[WARN] [1793371848.905183780] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 38.700000 but the latest data is at time 38.604000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371850.507274296] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=27 | areas_confirmadas(>=10)=16
+[INFO] [1793371850.783421919] [candidate_generation_node]: 8061 pontos apos voxel -> 6865 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371850.871977190] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371850.900430076] [candidate_generation_node]: MELHOR AREA (id=0, 28 conhecidas): (0.50, 0.67, 0.01) raio=0.70m score=0.919 confirmacoes=4769
+[WARN] [1793371850.973753376] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 40.700000 but the latest data is at time 40.644000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371853.092125200] [candidate_generation_node]: 15395 pontos apos voxel -> 14249 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371853.183728725] [candidate_generation_node]: 98/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371853.233104070] [candidate_generation_node]: MELHOR AREA (id=0, 62 conhecidas): (0.50, 0.67, 0.01) raio=0.70m score=0.919 confirmacoes=4798
+[WARN] [1793371853.247506671] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 42.800000 but the latest data is at time 42.708000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371853.705138496] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=69 | areas_confirmadas(>=10)=39
+[INFO] [1793371855.283783082] [candidate_generation_node]: 24949 pontos apos voxel -> 22380 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371855.386574916] [candidate_generation_node]: 99/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.3 graus
+[INFO] [1793371855.458626341] [candidate_generation_node]: MELHOR AREA (id=0, 102 conhecidas): (0.50, 0.67, 0.01) raio=0.70m score=0.919 confirmacoes=4809
+[WARN] [1793371855.480298280] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 44.900000 but the latest data is at time 44.832000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371857.130091639] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=120 | areas_confirmadas(>=10)=52
+[INFO] [1793371857.370389093] [candidate_generation_node]: 27258 pontos apos voxel -> 23235 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371857.489561269] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.3 graus
+[INFO] [1793371857.584233913] [candidate_generation_node]: MELHOR AREA (id=0, 125 conhecidas): (0.50, 0.67, 0.01) raio=0.70m score=0.919 confirmacoes=4815
+[WARN] [1793371857.611934796] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 46.900000 but the latest data is at time 46.812000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371859.353175314] [candidate_generation_node]: known_areas resetado (144 areas descartadas)
+[INFO] [1793371861.552225340] [candidate_generation_node]: 28081 pontos apos voxel -> 23050 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371861.611310794] [candidate_generation_node]: 99/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.3 graus
+[INFO] [1793371861.625187763] [candidate_generation_node]: MELHOR AREA (id=12, 48 conhecidas): (0.33, 0.33, 0.01) raio=0.70m score=0.912 confirmacoes=3
+[INFO] [1793371861.626601700] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=48 | areas_confirmadas(>=10)=0
+[WARN] [1793371861.669409250] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 49.100000 but the latest data is at time 49.080000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371863.571253790] [candidate_generation_node]: 30817 pontos apos voxel -> 26349 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371863.671466585] [candidate_generation_node]: 98/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.3 graus
+[INFO] [1793371863.705197123] [candidate_generation_node]: MELHOR AREA (id=1, 101 conhecidas): (0.43, -0.18, 0.00) raio=0.70m score=0.919 confirmacoes=14
+[WARN] [1793371863.712874930] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 53.100000 but the latest data is at time 52.944000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371864.728928926] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=116 | areas_confirmadas(>=10)=19
+[INFO] [1793371865.588831651] [candidate_generation_node]: 30925 pontos apos voxel -> 26437 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371865.720718066] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371865.787267938] [candidate_generation_node]: MELHOR AREA (id=1, 130 conhecidas): (0.43, -0.18, 0.00) raio=0.70m score=0.919 confirmacoes=20
+[WARN] [1793371865.802499864] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 55.100000 but the latest data is at time 54.936000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371867.953546768] [candidate_generation_node]: 31328 pontos apos voxel -> 26367 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371868.060361744] [candidate_generation_node]: 98/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793371868.136969504] [candidate_generation_node]: MELHOR AREA (id=1, 146 conhecidas): (0.43, -0.18, 0.00) raio=0.70m score=0.919 confirmacoes=33
+[INFO] [1793371868.143032245] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=146 | areas_confirmadas(>=10)=57
+[WARN] [1793371868.221138961] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 57.300000 but the latest data is at time 57.216000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371870.071297338] [candidate_generation_node]: 28196 pontos apos voxel -> 23577 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371870.186316218] [candidate_generation_node]: 98/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.3 graus
+[INFO] [1793371870.267102898] [candidate_generation_node]: MELHOR AREA (id=1, 158 conhecidas): (0.34, 0.11, 0.00) raio=0.70m score=0.919 confirmacoes=38
+[WARN] [1793371870.286740833] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 59.100000 but the latest data is at time 59.004000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371871.161874278] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=161 | areas_confirmadas(>=10)=79
+[INFO] [1793371872.105314529] [candidate_generation_node]: 27845 pontos apos voxel -> 23364 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371872.195602297] [candidate_generation_node]: 98/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.3 graus
+[INFO] [1793371872.740604812] [candidate_generation_node]: MELHOR AREA (id=1, 166 conhecidas): (0.34, 0.11, 0.00) raio=0.70m score=0.919 confirmacoes=46
+[WARN] [1793371872.767859748] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 61.500000 but the latest data is at time 61.428000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371874.258305107] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=169 | areas_confirmadas(>=10)=88
+[INFO] [1793371874.555577133] [candidate_generation_node]: 28042 pontos apos voxel -> 23398 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371874.670260135] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371874.789465456] [candidate_generation_node]: MELHOR AREA (id=1, 174 conhecidas): (0.34, 0.11, 0.00) raio=0.70m score=0.919 confirmacoes=48
+[WARN] [1793371874.812879673] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 63.500000 but the latest data is at time 63.300000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371876.611033265] [candidate_generation_node]: 29935 pontos apos voxel -> 24597 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371876.735886953] [candidate_generation_node]: 99/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371876.813254305] [candidate_generation_node]: MELHOR AREA (id=1, 181 conhecidas): (0.34, 0.11, 0.00) raio=0.70m score=0.919 confirmacoes=55
+[WARN] [1793371876.830332715] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 65.400000 but the latest data is at time 65.328000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371877.601501634] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=184 | areas_confirmadas(>=10)=109
+[INFO] [1793371878.650614097] [candidate_generation_node]: 27910 pontos apos voxel -> 23757 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371878.822229427] [candidate_generation_node]: MELHOR AREA (id=1, 187 conhecidas): (0.34, 0.11, 0.00) raio=0.70m score=0.919 confirmacoes=62
+[WARN] [1793371878.843752030] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 67.400000 but the latest data is at time 67.344000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371879.211119935] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371880.787326052] [candidate_generation_node]: 30276 pontos apos voxel -> 25373 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371880.991197532] [candidate_generation_node]: MELHOR AREA (id=1, 192 conhecidas): (0.34, 0.11, 0.00) raio=0.70m score=0.919 confirmacoes=69
+[INFO] [1793371881.011442977] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=192 | areas_confirmadas(>=10)=125
+[WARN] [1793371881.023105211] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 69.500000 but the latest data is at time 69.408000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371881.488373859] [candidate_generation_node]: 99/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371883.026351568] [candidate_generation_node]: 28963 pontos apos voxel -> 24678 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371883.174225903] [candidate_generation_node]: MELHOR AREA (id=1, 197 conhecidas): (0.34, 0.11, 0.00) raio=0.70m score=0.919 confirmacoes=74
+[WARN] [1793371883.198208284] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 71.800000 but the latest data is at time 71.664000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371883.854277185] [candidate_generation_node]: 99/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371884.453088091] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=199 | areas_confirmadas(>=10)=134
+[WARN] [1793371885.203197043] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 73.800000 but the latest data is at time 73.656000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371885.452015148] [candidate_generation_node]: 30957 pontos apos voxel -> 25937 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371885.576259528] [candidate_generation_node]: MELHOR AREA (id=1, 202 conhecidas): (0.34, 0.11, 0.00) raio=0.70m score=0.919 confirmacoes=81
+[INFO] [1793371885.862953522] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[WARN] [1793371887.356845638] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 75.700000 but the latest data is at time 75.540000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371887.651419473] [candidate_generation_node]: 25979 pontos apos voxel -> 22025 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371887.804130300] [candidate_generation_node]: MELHOR AREA (id=1, 207 conhecidas): (0.34, 0.11, 0.00) raio=0.70m score=0.919 confirmacoes=84
+[INFO] [1793371887.815959340] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=207 | areas_confirmadas(>=10)=142
+[INFO] [1793371888.161942554] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.3 graus
+[WARN] [1793371889.357562717] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 77.800000 but the latest data is at time 77.628000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371890.202380403] [candidate_generation_node]: 29396 pontos apos voxel -> 25087 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371890.286667942] [candidate_generation_node]: 99/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793371890.375521054] [candidate_generation_node]: MELHOR AREA (id=1, 211 conhecidas): (0.34, 0.11, 0.00) raio=0.70m score=0.919 confirmacoes=92
+[INFO] [1793371890.889470815] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=211 | areas_confirmadas(>=10)=148
+[WARN] [1793371891.401713537] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 79.600000 but the latest data is at time 79.524000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371892.243309352] [candidate_generation_node]: 30756 pontos apos voxel -> 26326 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371892.348889397] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793371892.436350245] [candidate_generation_node]: MELHOR AREA (id=1, 212 conhecidas): (0.34, 0.11, 0.00) raio=0.70m score=0.919 confirmacoes=95
+[WARN] [1793371893.552740956] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 81.800000 but the latest data is at time 81.732000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371893.993808988] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=213 | areas_confirmadas(>=10)=152
+[INFO] [1793371894.657129723] [candidate_generation_node]: 28421 pontos apos voxel -> 24312 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371894.747775261] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371894.849618575] [candidate_generation_node]: MELHOR AREA (id=1, 213 conhecidas): (0.34, 0.11, 0.00) raio=0.70m score=0.919 confirmacoes=102
+[WARN] [1793371895.762191792] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 84.100000 but the latest data is at time 83.928000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371896.764645671] [candidate_generation_node]: 27749 pontos apos voxel -> 23703 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371896.851888151] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371896.946045252] [candidate_generation_node]: MELHOR AREA (id=1, 216 conhecidas): (0.34, 0.11, 0.00) raio=0.70m score=0.919 confirmacoes=113
+[INFO] [1793371897.381898473] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=216 | areas_confirmadas(>=10)=157
+[WARN] [1793371897.847733084] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 86.200000 but the latest data is at time 86.136000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371898.897197824] [candidate_generation_node]: 27006 pontos apos voxel -> 22542 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371898.988648429] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371899.071660781] [candidate_generation_node]: MELHOR AREA (id=1, 217 conhecidas): (0.34, 0.11, 0.00) raio=0.70m score=0.919 confirmacoes=115
+[WARN] [1793371899.946341419] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 88.300000 but the latest data is at time 88.236000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371900.850422414] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=220 | areas_confirmadas(>=10)=161
+[INFO] [1793371901.120149151] [candidate_generation_node]: 29060 pontos apos voxel -> 24882 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371901.199402082] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371901.304243375] [candidate_generation_node]: MELHOR AREA (id=1, 220 conhecidas): (0.34, 0.11, 0.00) raio=0.70m score=0.919 confirmacoes=120
+[WARN] [1793371902.119025811] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 90.300000 but the latest data is at time 90.228000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371903.562276836] [candidate_generation_node]: 25711 pontos apos voxel -> 21407 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371903.610835965] [candidate_generation_node]: 99/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371903.673756240] [candidate_generation_node]: MELHOR AREA (id=1, 222 conhecidas): (0.34, 0.11, 0.00) raio=0.70m score=0.919 confirmacoes=125
+[INFO] [1793371904.174076616] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=222 | areas_confirmadas(>=10)=168
+[WARN] [1793371904.180806223] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 92.300000 but the latest data is at time 92.232000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371905.735587093] [candidate_generation_node]: 25822 pontos apos voxel -> 21057 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371905.811334589] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371905.854214922] [candidate_generation_node]: MELHOR AREA (id=1, 222 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[WARN] [1793371906.311951212] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 94.500000 but the latest data is at time 94.344000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371907.507128539] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=223 | areas_confirmadas(>=10)=172
+[INFO] [1793371907.765758603] [candidate_generation_node]: 29065 pontos apos voxel -> 23753 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371907.856916962] [candidate_generation_node]: 99/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371907.915545352] [candidate_generation_node]: MELHOR AREA (id=1, 223 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[WARN] [1793371908.385981831] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 96.600000 but the latest data is at time 96.432000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371910.132921803] [candidate_generation_node]: 28036 pontos apos voxel -> 22913 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371910.233234352] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371910.351455529] [candidate_generation_node]: MELHOR AREA (id=1, 223 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[WARN] [1793371910.475034181] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 98.700000 but the latest data is at time 98.652000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371910.765800760] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=223 | areas_confirmadas(>=10)=174
+[INFO] [1793371912.145550126] [candidate_generation_node]: 28492 pontos apos voxel -> 23247 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371912.637149075] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793371912.781207373] [candidate_generation_node]: MELHOR AREA (id=1, 224 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[WARN] [1793371912.822662011] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 101.000000 but the latest data is at time 100.716000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371913.787311216] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=226 | areas_confirmadas(>=10)=175
+[INFO] [1793371914.867286248] [candidate_generation_node]: 27481 pontos apos voxel -> 22435 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371914.980039617] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793371915.136196447] [candidate_generation_node]: MELHOR AREA (id=1, 227 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[WARN] [1793371915.173325031] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 103.000000 but the latest data is at time 102.972000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371916.827940810] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=228 | areas_confirmadas(>=10)=176
+[INFO] [1793371916.957154968] [candidate_generation_node]: 27399 pontos apos voxel -> 22378 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371917.060294959] [candidate_generation_node]: 99/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371917.183925852] [candidate_generation_node]: MELHOR AREA (id=1, 228 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[WARN] [1793371917.218849722] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 105.100000 but the latest data is at time 105.024000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371918.978927281] [candidate_generation_node]: 27399 pontos apos voxel -> 22358 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371919.165225409] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371919.384312680] [candidate_generation_node]: MELHOR AREA (id=1, 229 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[WARN] [1793371919.437756619] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 107.100000 but the latest data is at time 106.848000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371920.220935881] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=230 | areas_confirmadas(>=10)=177
+[INFO] [1793371921.427047155] [candidate_generation_node]: 29206 pontos apos voxel -> 23906 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371921.568072919] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793371921.736257383] [candidate_generation_node]: MELHOR AREA (id=1, 230 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[WARN] [1793371921.780420056] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 109.100000 but the latest data is at time 109.044000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371923.266230741] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=232 | areas_confirmadas(>=10)=180
+[INFO] [1793371923.669475571] [candidate_generation_node]: 30314 pontos apos voxel -> 24904 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371923.806836629] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793371923.886282844] [candidate_generation_node]: MELHOR AREA (id=1, 232 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[WARN] [1793371923.914872206] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 111.300000 but the latest data is at time 111.264000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371925.873664553] [candidate_generation_node]: 30568 pontos apos voxel -> 25132 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371925.944726427] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793371925.988163104] [candidate_generation_node]: MELHOR AREA (id=1, 232 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[WARN] [1793371926.009386059] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 113.500000 but the latest data is at time 113.436000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371926.368539708] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=232 | areas_confirmadas(>=10)=184
+[INFO] [1793371927.991531357] [candidate_generation_node]: MELHOR AREA (id=1, 234 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[WARN] [1793371928.013263609] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 115.500000 but the latest data is at time 115.308000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371928.333073814] [candidate_generation_node]: 25420 pontos apos voxel -> 20762 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371928.424225722] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371929.703943979] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=235 | areas_confirmadas(>=10)=187
+[INFO] [1793371930.040614648] [candidate_generation_node]: MELHOR AREA (id=1, 235 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[WARN] [1793371930.075959932] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 117.500000 but the latest data is at time 117.420000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371930.750498132] [candidate_generation_node]: 27438 pontos apos voxel -> 22444 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371930.837742101] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793371932.341245572] [candidate_generation_node]: MELHOR AREA (id=1, 235 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[WARN] [1793371932.377376742] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 119.800000 but the latest data is at time 119.640000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371932.911830308] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=235 | areas_confirmadas(>=10)=188
+[INFO] [1793371933.135119208] [candidate_generation_node]: 26317 pontos apos voxel -> 21449 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371933.254640449] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371934.406362313] [candidate_generation_node]: MELHOR AREA (id=1, 237 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[WARN] [1793371934.446531785] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 121.700000 but the latest data is at time 121.536000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371935.687150346] [candidate_generation_node]: 30278 pontos apos voxel -> 24852 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371935.780016486] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793371936.456888394] [candidate_generation_node]: MELHOR AREA (id=1, 237 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[INFO] [1793371936.479596558] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=237 | areas_confirmadas(>=10)=190
+[WARN] [1793371936.487375364] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 123.800000 but the latest data is at time 123.624000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371937.702066329] [candidate_generation_node]: 29811 pontos apos voxel -> 24449 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371938.212867955] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793371938.720949903] [candidate_generation_node]: MELHOR AREA (id=1, 238 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[WARN] [1793371938.743999693] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 125.900000 but the latest data is at time 125.808000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371939.545565737] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=238 | areas_confirmadas(>=10)=192
+[INFO] [1793371939.811622636] [candidate_generation_node]: 30100 pontos apos voxel -> 24697 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371940.260456551] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793371940.748983300] [candidate_generation_node]: MELHOR AREA (id=1, 238 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[WARN] [1793371940.789209682] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 127.900000 but the latest data is at time 127.896000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371941.988496681] [candidate_generation_node]: 29810 pontos apos voxel -> 24439 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371942.459104080] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793371942.598351406] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=238 | areas_confirmadas(>=10)=194
+[INFO] [1793371942.978133222] [candidate_generation_node]: MELHOR AREA (id=1, 238 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[WARN] [1793371943.001544040] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 130.100000 but the latest data is at time 130.032000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371944.307361935] [candidate_generation_node]: 26431 pontos apos voxel -> 21474 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371944.885955801] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[WARN] [1793371945.053593558] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 132.300000 but the latest data is at time 132.228000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371945.346295289] [candidate_generation_node]: MELHOR AREA (id=1, 238 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[INFO] [1793371945.845491343] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=238 | areas_confirmadas(>=10)=194
+[INFO] [1793371946.384844598] [candidate_generation_node]: 24953 pontos apos voxel -> 20223 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371946.953456113] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[WARN] [1793371947.079613486] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 134.200000 but the latest data is at time 134.136000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371947.354521834] [candidate_generation_node]: MELHOR AREA (id=1, 238 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[INFO] [1793371948.438476533] [candidate_generation_node]: 24484 pontos apos voxel -> 19826 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371948.955389352] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=238 | areas_confirmadas(>=10)=196
+[INFO] [1793371949.309183564] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793371949.374925116] [candidate_generation_node]: MELHOR AREA (id=1, 238 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[WARN] [1793371949.463829735] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 136.700000 but the latest data is at time 136.608000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371950.526969103] [candidate_generation_node]: 28054 pontos apos voxel -> 22849 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371951.387128878] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371951.469493465] [candidate_generation_node]: MELHOR AREA (id=1, 238 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[WARN] [1793371951.505726054] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 138.700000 but the latest data is at time 138.516000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371952.397789780] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=238 | areas_confirmadas(>=10)=197
+[INFO] [1793371952.824815158] [candidate_generation_node]: 24442 pontos apos voxel -> 19847 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371953.392068623] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[WARN] [1793371953.512305021] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 140.600000 but the latest data is at time 140.568000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371953.875006344] [candidate_generation_node]: MELHOR AREA (id=1, 238 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[INFO] [1793371955.226310791] [candidate_generation_node]: 27341 pontos apos voxel -> 22337 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371955.422123054] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=238 | areas_confirmadas(>=10)=198
+[INFO] [1793371955.715840107] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[WARN] [1793371955.831604900] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 142.900000 but the latest data is at time 142.836000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371956.383785357] [candidate_generation_node]: MELHOR AREA (id=1, 238 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[INFO] [1793371957.566160286] [candidate_generation_node]: 28364 pontos apos voxel -> 23170 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371958.033820368] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[WARN] [1793371958.150366634] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 145.200000 but the latest data is at time 145.116000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371958.569882704] [candidate_generation_node]: MELHOR AREA (id=1, 240 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[INFO] [1793371958.594789770] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=240 | areas_confirmadas(>=10)=198
+[INFO] [1793371959.755835819] [candidate_generation_node]: 26527 pontos apos voxel -> 21632 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371960.342834444] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[WARN] [1793371960.531341745] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 147.500000 but the latest data is at time 147.432000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371961.274170865] [candidate_generation_node]: MELHOR AREA (id=1, 240 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[INFO] [1793371961.732128566] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=240 | areas_confirmadas(>=10)=200
+[INFO] [1793371962.060613170] [candidate_generation_node]: 24859 pontos apos voxel -> 20195 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371962.605390732] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[WARN] [1793371962.706220218] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 149.700000 but the latest data is at time 149.640000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371963.469005012] [candidate_generation_node]: MELHOR AREA (id=1, 241 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[INFO] [1793371964.242839853] [candidate_generation_node]: 25803 pontos apos voxel -> 20975 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371964.878744856] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371965.033083379] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=241 | areas_confirmadas(>=10)=202
+[WARN] [1793371965.043431361] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 151.900000 but the latest data is at time 151.836000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371965.472970431] [candidate_generation_node]: MELHOR AREA (id=1, 241 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[INFO] [1793371966.651836687] [candidate_generation_node]: 29189 pontos apos voxel -> 23922 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371967.271667887] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[WARN] [1793371967.345141953] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 154.300000 but the latest data is at time 154.236000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371967.797642420] [candidate_generation_node]: MELHOR AREA (id=1, 241 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[INFO] [1793371968.274548081] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=241 | areas_confirmadas(>=10)=202
+[INFO] [1793371968.978967301] [candidate_generation_node]: 27028 pontos apos voxel -> 21983 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371969.492566265] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[WARN] [1793371969.659460344] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 156.600000 but the latest data is at time 156.432000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371969.974009443] [candidate_generation_node]: MELHOR AREA (id=1, 241 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[INFO] [1793371971.002096857] [candidate_generation_node]: 27467 pontos apos voxel -> 22395 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371971.603761131] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793371971.738061414] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=241 | areas_confirmadas(>=10)=202
+[WARN] [1793371971.745522001] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 158.600000 but the latest data is at time 158.532000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371972.134144069] [candidate_generation_node]: MELHOR AREA (id=1, 241 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[INFO] [1793371973.191850567] [candidate_generation_node]: 25885 pontos apos voxel -> 21546 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371973.622249091] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[WARN] [1793371973.789465964] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 160.700000 but the latest data is at time 160.524000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371974.393924224] [candidate_generation_node]: MELHOR AREA (id=1, 244 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[INFO] [1793371974.790904227] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=244 | areas_confirmadas(>=10)=202
+[INFO] [1793371975.458690006] [candidate_generation_node]: 27591 pontos apos voxel -> 22443 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371976.314980267] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793371976.415026129] [candidate_generation_node]: MELHOR AREA (id=1, 245 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[WARN] [1793371976.435679482] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 163.300000 but the latest data is at time 163.224000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371978.055209477] [candidate_generation_node]: 26116 pontos apos voxel -> 22328 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371978.241076426] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=245 | areas_confirmadas(>=10)=202
+[INFO] [1793371978.499779354] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793371978.566290715] [candidate_generation_node]: MELHOR AREA (id=1, 245 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[WARN] [1793371978.619410788] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 165.600000 but the latest data is at time 165.420000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371980.351568478] [candidate_generation_node]: 28119 pontos apos voxel -> 23495 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[WARN] [1793371980.619765553] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 167.600000 but the latest data is at time 167.448000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371980.945542299] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793371981.050494830] [candidate_generation_node]: MELHOR AREA (id=1, 245 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[INFO] [1793371981.466428320] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=245 | areas_confirmadas(>=10)=202
+[INFO] [1793371982.579873432] [candidate_generation_node]: 28044 pontos apos voxel -> 24081 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[WARN] [1793371982.726339053] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 169.600000 but the latest data is at time 169.548000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371983.064100451] [candidate_generation_node]: 99/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793371983.106758077] [candidate_generation_node]: MELHOR AREA (id=1, 245 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[INFO] [1793371984.545030705] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=246 | areas_confirmadas(>=10)=203
+[INFO] [1793371984.828090029] [candidate_generation_node]: 28511 pontos apos voxel -> 24505 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[WARN] [1793371984.942466476] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 171.800000 but the latest data is at time 171.744000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371985.158279382] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371985.217187287] [candidate_generation_node]: MELHOR AREA (id=1, 246 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[INFO] [1793371987.862689908] [candidate_generation_node]: 27578 pontos apos voxel -> 23743 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371987.909186987] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793371987.943594045] [candidate_generation_node]: MELHOR AREA (id=1, 246 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[INFO] [1793371987.952672239] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=246 | areas_confirmadas(>=10)=203
+[INFO] [1793371989.984439895] [candidate_generation_node]: 25642 pontos apos voxel -> 21982 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371990.024671221] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793371990.064957627] [candidate_generation_node]: MELHOR AREA (id=1, 247 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[WARN] [1793371990.078530191] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 172.900000 but the latest data is at time 172.836000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371992.197290023] [candidate_generation_node]: 24241 pontos apos voxel -> 20783 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371992.276591969] [candidate_generation_node]: 99/100 candidatos validos | raio min/media/max: 0.30/0.70/0.70m | inclinacao media: 0.3 graus
+[INFO] [1793371992.352055384] [candidate_generation_node]: MELHOR AREA (id=1, 247 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[INFO] [1793371992.370561037] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=247 | areas_confirmadas(>=10)=204
+[WARN] [1793371992.378916314] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 173.300000 but the latest data is at time 173.040000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371994.250855598] [candidate_generation_node]: 26458 pontos apos voxel -> 22862 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371994.360124270] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.30/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793371994.460986846] [candidate_generation_node]: MELHOR AREA (id=1, 248 conhecidas): (0.42, -0.35, 0.00) raio=0.70m score=0.921 confirmacoes=126
+[WARN] [1793371994.492837813] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 181.100000 but the latest data is at time 181.032000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371995.781054480] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=248 | areas_confirmadas(>=10)=206
+[WARN] [1793371996.556565648] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 183.300000 but the latest data is at time 183.048000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793371998.767899290] [candidate_generation_node]: 26175 pontos apos voxel -> 22376 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793371998.839062995] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793371998.885002393] [candidate_generation_node]: MELHOR AREA (id=4, 248 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=410
+[INFO] [1793371998.900936008] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=248 | areas_confirmadas(>=10)=206
+[WARN] [1793371998.904712921] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 184.400000 but the latest data is at time 184.320000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372000.853129251] [candidate_generation_node]: 25443 pontos apos voxel -> 21768 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372000.952584621] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793372001.092912090] [candidate_generation_node]: MELHOR AREA (id=4, 248 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=411
+[WARN] [1793372001.136910780] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 186.800000 but the latest data is at time 186.528000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372005.226541288] [candidate_generation_node]: 25390 pontos apos voxel -> 21847 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372005.381801927] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372005.492185576] [candidate_generation_node]: MELHOR AREA (id=4, 248 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=411
+[INFO] [1793372005.522004418] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=248 | areas_confirmadas(>=10)=206
+[WARN] [1793372005.847904648] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 187.500000 but the latest data is at time 187.320000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372007.504430967] [candidate_generation_node]: 24966 pontos apos voxel -> 21547 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372007.679761369] [candidate_generation_node]: 99/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793372007.774509841] [candidate_generation_node]: MELHOR AREA (id=4, 248 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=421
+[WARN] [1793372007.879347765] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 193.900000 but the latest data is at time 193.800000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372010.351719193] [candidate_generation_node]: 23950 pontos apos voxel -> 20643 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372010.506537977] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372010.676960145] [candidate_generation_node]: MELHOR AREA (id=4, 248 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=424
+[INFO] [1793372010.711625933] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=248 | areas_confirmadas(>=10)=206
+[WARN] [1793372010.721712611] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 195.200000 but the latest data is at time 195.120000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372013.894999279] [candidate_generation_node]: 24580 pontos apos voxel -> 21021 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372014.018624076] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793372014.130566884] [candidate_generation_node]: MELHOR AREA (id=4, 251 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=434
+[INFO] [1793372014.157016934] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=251 | areas_confirmadas(>=10)=207
+[WARN] [1793372014.503552174] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 198.100000 but the latest data is at time 198.036000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372017.432836680] [candidate_generation_node]: 24885 pontos apos voxel -> 21482 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372017.495165027] [candidate_generation_node]: 99/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372017.538072637] [candidate_generation_node]: MELHOR AREA (id=4, 252 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=437
+[INFO] [1793372017.553224014] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=252 | areas_confirmadas(>=10)=208
+[WARN] [1793372017.564093759] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 202.400000 but the latest data is at time 202.236000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372019.677470609] [candidate_generation_node]: 25103 pontos apos voxel -> 21602 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372019.756097817] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793372019.802250889] [candidate_generation_node]: MELHOR AREA (id=4, 252 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=443
+[WARN] [1793372019.831326176] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 205.700000 but the latest data is at time 205.656000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372020.674940188] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=253 | areas_confirmadas(>=10)=208
+[INFO] [1793372021.697025698] [candidate_generation_node]: 25258 pontos apos voxel -> 21740 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372021.776473334] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372021.834241595] [candidate_generation_node]: MELHOR AREA (id=4, 253 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=452
+[WARN] [1793372021.871266355] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 207.800000 but the latest data is at time 207.612000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372025.150549774] [candidate_generation_node]: 26194 pontos apos voxel -> 22587 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372025.211029399] [candidate_generation_node]: 99/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372025.297384116] [candidate_generation_node]: MELHOR AREA (id=4, 253 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=455
+[INFO] [1793372025.317817442] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=253 | areas_confirmadas(>=10)=209
+[WARN] [1793372025.330027237] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 209.500000 but the latest data is at time 209.316000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[WARN] [1793372027.440446281] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 213.300000 but the latest data is at time 212.988000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372029.153236172] [candidate_generation_node]: 23571 pontos apos voxel -> 20281 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372029.251799791] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372029.302693607] [candidate_generation_node]: MELHOR AREA (id=4, 253 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=463
+[INFO] [1793372029.323737186] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=253 | areas_confirmadas(>=10)=209
+[WARN] [1793372029.773541440] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 214.400000 but the latest data is at time 214.368000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372031.287551220] [candidate_generation_node]: 25259 pontos apos voxel -> 21725 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372031.347798296] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793372031.424736659] [candidate_generation_node]: MELHOR AREA (id=4, 254 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=472
+[WARN] [1793372031.818480471] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 215.800000 but the latest data is at time 215.760000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372032.475636628] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=254 | areas_confirmadas(>=10)=210
+[INFO] [1793372033.654614260] [candidate_generation_node]: 24750 pontos apos voxel -> 21268 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372033.736910302] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.30/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372033.851985578] [candidate_generation_node]: MELHOR AREA (id=4, 254 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=475
+[WARN] [1793372033.897025574] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 219.600000 but the latest data is at time 219.432000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372035.522126114] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=256 | areas_confirmadas(>=10)=210
+[INFO] [1793372035.667876697] [candidate_generation_node]: 22826 pontos apos voxel -> 20011 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372035.740264602] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.3 graus
+[INFO] [1793372035.862645202] [candidate_generation_node]: MELHOR AREA (id=4, 256 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=481
+[WARN] [1793372035.900893502] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 221.500000 but the latest data is at time 221.400000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372039.520192405] [candidate_generation_node]: 24509 pontos apos voxel -> 21075 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372039.575802993] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372039.627647850] [candidate_generation_node]: MELHOR AREA (id=4, 257 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=489
+[INFO] [1793372039.647458428] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=257 | areas_confirmadas(>=10)=213
+[WARN] [1793372039.662087658] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 223.300000 but the latest data is at time 223.224000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372041.546188038] [candidate_generation_node]: 24243 pontos apos voxel -> 21342 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372041.621746672] [candidate_generation_node]: 99/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793372041.665283475] [candidate_generation_node]: MELHOR AREA (id=4, 257 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=491
+[WARN] [1793372041.692754808] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 227.300000 but the latest data is at time 227.256000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372042.955601800] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=257 | areas_confirmadas(>=10)=214
+[WARN] [1793372043.719032934] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 229.400000 but the latest data is at time 229.308000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372043.851985357] [candidate_generation_node]: 26086 pontos apos voxel -> 22968 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372043.994742256] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793372044.131718676] [candidate_generation_node]: MELHOR AREA (id=4, 257 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=499
+[INFO] [1793372045.951237263] [candidate_generation_node]: 24665 pontos apos voxel -> 21739 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372046.044153565] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372046.124090365] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=258 | areas_confirmadas(>=10)=215
+[WARN] [1793372046.132712193] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 231.700000 but the latest data is at time 231.600000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372046.650810353] [candidate_generation_node]: MELHOR AREA (id=4, 258 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=506
+[INFO] [1793372048.048851748] [candidate_generation_node]: 26197 pontos apos voxel -> 23612 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372048.141198196] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.3 graus
+[WARN] [1793372048.243309584] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 233.600000 but the latest data is at time 233.532000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372048.699647335] [candidate_generation_node]: MELHOR AREA (id=4, 259 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=515
+[INFO] [1793372049.331609507] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=259 | areas_confirmadas(>=10)=215
+[INFO] [1793372050.213695338] [candidate_generation_node]: 23233 pontos apos voxel -> 20326 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372050.325871041] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.4 graus
+[WARN] [1793372050.458023534] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 235.700000 but the latest data is at time 235.632000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372051.128845610] [candidate_generation_node]: MELHOR AREA (id=4, 260 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=520
+[INFO] [1793372052.414747090] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=261 | areas_confirmadas(>=10)=215
+[WARN] [1793372052.489081990] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 237.900000 but the latest data is at time 237.756000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372052.722515329] [candidate_generation_node]: 26233 pontos apos voxel -> 23617 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372052.829161307] [candidate_generation_node]: 99/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.1 graus
+[INFO] [1793372055.166076814] [candidate_generation_node]: 24304 pontos apos voxel -> 21846 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372055.226007914] [candidate_generation_node]: 99/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372055.304244609] [candidate_generation_node]: MELHOR AREA (id=4, 261 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=526
+[WARN] [1793372055.330205774] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 238.700000 but the latest data is at time 238.536000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372056.212980812] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=261 | areas_confirmadas(>=10)=216
+[INFO] [1793372058.260161936] [candidate_generation_node]: 26599 pontos apos voxel -> 23405 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372058.326393443] [candidate_generation_node]: 99/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372058.358812442] [candidate_generation_node]: MELHOR AREA (id=4, 261 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=530
+[WARN] [1793372058.400841522] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 241.000000 but the latest data is at time 240.864000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372059.984415864] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=261 | areas_confirmadas(>=10)=218
+[INFO] [1793372060.540022278] [candidate_generation_node]: 24713 pontos apos voxel -> 22184 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372060.659867257] [candidate_generation_node]: 99/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.3 graus
+[INFO] [1793372060.855048620] [candidate_generation_node]: MELHOR AREA (id=4, 261 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=533
+[WARN] [1793372060.914393292] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 246.100000 but the latest data is at time 245.736000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372062.850901207] [candidate_generation_node]: 23871 pontos apos voxel -> 21359 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372062.965071655] [candidate_generation_node]: 98/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.4 graus
+[INFO] [1793372063.108065590] [candidate_generation_node]: MELHOR AREA (id=4, 261 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=536
+[INFO] [1793372063.139960975] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=261 | areas_confirmadas(>=10)=218
+[WARN] [1793372063.151838137] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 248.200000 but the latest data is at time 248.100000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372065.122269307] [candidate_generation_node]: 23309 pontos apos voxel -> 20901 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372065.207029203] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372065.284647239] [candidate_generation_node]: MELHOR AREA (id=4, 261 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=544
+[WARN] [1793372065.323754293] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 250.200000 but the latest data is at time 250.152000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372066.618167459] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=261 | areas_confirmadas(>=10)=218
+[INFO] [1793372067.251991055] [candidate_generation_node]: 99/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372067.362679912] [candidate_generation_node]: MELHOR AREA (id=4, 261 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=553
+[WARN] [1793372067.397907868] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 252.200000 but the latest data is at time 251.940000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372067.772670947] [candidate_generation_node]: 24616 pontos apos voxel -> 22151 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372069.348951310] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.3 graus
+[INFO] [1793372069.506594372] [candidate_generation_node]: MELHOR AREA (id=4, 261 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=559
+[WARN] [1793372069.564446529] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 254.100000 but the latest data is at time 253.944000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372070.029792599] [candidate_generation_node]: 26355 pontos apos voxel -> 23768 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372070.363262409] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=261 | areas_confirmadas(>=10)=218
+[INFO] [1793372071.683645915] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372071.771665893] [candidate_generation_node]: MELHOR AREA (id=4, 261 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=565
+[WARN] [1793372071.857813747] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 256.400000 but the latest data is at time 256.344000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372072.458067186] [candidate_generation_node]: 23627 pontos apos voxel -> 21208 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372073.587331844] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=261 | areas_confirmadas(>=10)=219
+[INFO] [1793372073.905109940] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372074.029944475] [candidate_generation_node]: MELHOR AREA (id=4, 261 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=576
+[WARN] [1793372074.079653247] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 258.500000 but the latest data is at time 258.444000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372075.140743860] [candidate_generation_node]: 24897 pontos apos voxel -> 22393 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[WARN] [1793372076.114313539] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 260.600000 but the latest data is at time 260.544000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372076.299907879] [candidate_generation_node]: 98/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372076.352943900] [candidate_generation_node]: MELHOR AREA (id=4, 261 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=582
+[INFO] [1793372076.853063515] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=261 | areas_confirmadas(>=10)=219
+[INFO] [1793372077.895135463] [candidate_generation_node]: 22621 pontos apos voxel -> 20289 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[WARN] [1793372078.202909448] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 262.400000 but the latest data is at time 262.344000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372078.767375747] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.30/0.69/0.70m | inclinacao media: 0.3 graus
+[INFO] [1793372078.830102877] [candidate_generation_node]: MELHOR AREA (id=4, 261 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=587
+[INFO] [1793372080.135048385] [candidate_generation_node]: 24195 pontos apos voxel -> 21718 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372080.390144345] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=261 | areas_confirmadas(>=10)=219
+[WARN] [1793372080.403111179] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 264.600000 but the latest data is at time 264.552000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372080.826263412] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.30/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372080.864264501] [candidate_generation_node]: MELHOR AREA (id=4, 261 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=597
+[INFO] [1793372082.955947030] [candidate_generation_node]: 25821 pontos apos voxel -> 23204 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372083.031986547] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372083.067941656] [candidate_generation_node]: MELHOR AREA (id=4, 261 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=604
+[WARN] [1793372083.089757814] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 267.400000 but the latest data is at time 267.336000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372083.543406717] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=261 | areas_confirmadas(>=10)=219
+[INFO] [1793372085.129650722] [candidate_generation_node]: MELHOR AREA (id=4, 261 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=610
+[WARN] [1793372085.171728948] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 269.400000 but the latest data is at time 269.328000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372085.469465265] [candidate_generation_node]: 25228 pontos apos voxel -> 23027 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372085.535353391] [candidate_generation_node]: 99/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372086.549514023] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=262 | areas_confirmadas(>=10)=220
+[INFO] [1793372087.290735942] [candidate_generation_node]: MELHOR AREA (id=4, 262 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=613
+[WARN] [1793372087.338509358] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 271.600000 but the latest data is at time 271.428000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372087.596667218] [candidate_generation_node]: 22642 pontos apos voxel -> 20306 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372087.708769797] [candidate_generation_node]: 99/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372089.380441751] [candidate_generation_node]: MELHOR AREA (id=4, 262 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=614
+[INFO] [1793372089.655770937] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=262 | areas_confirmadas(>=10)=220
+[WARN] [1793372089.678327493] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 273.300000 but the latest data is at time 273.240000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372090.304378620] [candidate_generation_node]: 22821 pontos apos voxel -> 20463 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372090.411144208] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372092.336081496] [candidate_generation_node]: MELHOR AREA (id=4, 262 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=618
+[WARN] [1793372092.391087634] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 276.200000 but the latest data is at time 276.156000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372092.956665308] [candidate_generation_node]: 25051 pontos apos voxel -> 22832 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372093.038198318] [candidate_generation_node]: 99/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372093.131593775] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=262 | areas_confirmadas(>=10)=220
+[INFO] [1793372094.463401735] [candidate_generation_node]: MELHOR AREA (id=4, 263 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=624
+[WARN] [1793372094.517155384] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 278.500000 but the latest data is at time 278.412000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372095.530693809] [candidate_generation_node]: 22937 pontos apos voxel -> 20859 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372095.671121280] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372096.538592169] [candidate_generation_node]: MELHOR AREA (id=4, 263 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=627
+[INFO] [1793372096.575583502] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=263 | areas_confirmadas(>=10)=220
+[WARN] [1793372096.592181576] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 280.400000 but the latest data is at time 280.248000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372098.124173516] [candidate_generation_node]: 25407 pontos apos voxel -> 23769 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372098.209366185] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372099.025127877] [candidate_generation_node]: MELHOR AREA (id=4, 265 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=632
+[WARN] [1793372099.080545024] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 282.800000 but the latest data is at time 282.636000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372099.708861099] [candidate_generation_node]: [CALIBRACAO] voxel=0.06m | total_areas=265 | areas_confirmadas(>=10)=222
+[INFO] [1793372100.251053503] [candidate_generation_node]: 100/100 candidatos validos | raio min/media/max: 0.70/0.70/0.70m | inclinacao media: 0.2 graus
+[INFO] [1793372100.834043476] [candidate_generation_node]: 22199 pontos apos voxel -> 20637 sobrevivem ao filtro coarse (grid 1.0m, altura max 0.5m)
+[INFO] [1793372101.065194265] [candidate_generation_node]: MELHOR AREA (id=4, 265 conhecidas): (-0.35, 0.02, -0.00) raio=0.70m score=0.922 confirmacoes=640
+[WARN] [1793372101.114585052] [candidate_generation_node]: TF nao disponivel ainda: Lookup would require extrapolation into the future.  Requested time 284.700000 but the latest data is at time 284.640000, when looking up transform from frame [x500_px4/livox_avia/lidar_3d/gpu_ray] to frame [earth]
+[INFO] [1793372316.660311731] [candidate_generation_node]: known_areas salvo em /tmp/known_areas_final_2026-10-30_14-50-35.json (265 areas)
+Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:389
+Traceback (most recent call last):
+  File "/home/developer/aerostack2_ws/src/aerostack2_ws/src/project_landing-tcc_lucca/candidate_generation.py", line 802, in <module>
+    main()
+  File "/home/developer/aerostack2_ws/src/aerostack2_ws/src/project_landing-tcc_lucca/candidate_generation.py", line 798, in main
+    rclpy.shutdown()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+    _shutdown(context=context)
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+    return context.shutdown()
+  File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+    self.__context.shutdown()
+rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241

@@ -1,0 +1,1 @@
+sim_time_s,n_search_points,downsample_time_ms,pca_time_ms,t_since_reset_s,drone_x,drone_y,r_max,n_raw,n_voxel,n_coarse,coarse_ms,kdtree_ms,pca_loop_ms,n_pca_iter,n_sampled,n_none,n_rough_rej,n_accepted,n_accepted_in_bounds,n_known,n_confirmed,frame_total_ms

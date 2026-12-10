@@ -1,0 +1,162 @@
+diff --git a/aerostack2_ws/src/project_landing-tcc_lucca/candidate_generation.py b/aerostack2_ws/src/project_landing-tcc_lucca/candidate_generation.py
+index 8f8874c..d973e7c 100644
+--- a/aerostack2_ws/src/project_landing-tcc_lucca/candidate_generation.py
++++ b/aerostack2_ws/src/project_landing-tcc_lucca/candidate_generation.py
+@@ -183,6 +183,9 @@ class CandidateGenerationNode(Node):
+         self.debug_csv = None
+ 
+         self.t_start = time.time()
++        self.t_reset = self.t_start   # atualizado em _reset_callback (inicio da busca)
++        self._frame = {}              # estatisticas do quadro atual (preenchidas em _process_cloud)
++        self._grow_stats = {}         # estatisticas de _grow_candidates
+ 
+         self.declare_parameter('timing_csv_path', '')
+         timing_csv_path = self.get_parameter('timing_csv_path').value
+@@ -191,7 +194,15 @@ class CandidateGenerationNode(Node):
+             import csv
+             self.timing_csv_file = open(timing_csv_path, 'w', newline='')
+             self.timing_csv = csv.writer(self.timing_csv_file)
+-            self.timing_csv.writerow(['sim_time_s', 'n_search_points', 'downsample_time_ms', 'pca_time_ms'])
++            # As 4 primeiras colunas mantem nome e ordem originais (compativel com plot_executation_time.py).
++            # sim_time_s = relogio de parede desde que o no subiu; use t_since_reset_s para alinhar a busca.
++            self.timing_csv.writerow([
++                'sim_time_s', 'n_search_points', 'downsample_time_ms', 'pca_time_ms',
++                't_since_reset_s', 'drone_x', 'drone_y', 'r_max',
++                'n_raw', 'n_voxel', 'n_coarse', 'coarse_ms',
++                'kdtree_ms', 'pca_loop_ms', 'n_pca_iter',
++                'n_sampled', 'n_none', 'n_rough_rej', 'n_accepted', 'n_accepted_in_bounds',
++                'n_known', 'n_confirmed', 'frame_total_ms'])
+ 
+         if debug_csv_path:
+             import csv
+@@ -202,6 +213,28 @@ class CandidateGenerationNode(Node):
+ 
+ 
+     def cloud_callback(self, msg: PointCloud2) -> None:
++        """Wrapper: mede o tempo total do quadro e grava uma linha no CSV de timing."""
++        t_cb = time.perf_counter()
++        self._frame = {}
++        self._process_cloud(msg)
++        f = self._frame
++        if self.timing_csv is None or 'pca_ms' not in f:
++            return
++        g = self._grow_stats
++        pos = self.current_position
++        px, py = (float(pos[0]), float(pos[1])) if pos is not None else (float('nan'), float('nan'))
++        n_conf = sum(1 for a in self.known_areas.values() if a['confirmations'] >= 10)
++        self.timing_csv.writerow([
++            time.time() - self.t_start, self.n_search_points, f['downsample_ms'], f['pca_ms'],
++            time.time() - self.t_reset, px, py, self.r_max,
++            f['n_raw'], f['n_voxel'], f['n_coarse'], f['coarse_ms'],
++            g['kdtree_ms'], g['pca_loop_ms'], g['n_pca_iter'],
++            g['n_sampled'], g['n_none'], g['n_rough_rej'], g['n_accepted'],
++            f.get('n_accepted_in_bounds', 0),
++            len(self.known_areas), n_conf, (time.perf_counter() - t_cb) * 1000.0])
++        self.timing_csv_file.flush()
++
++    def _process_cloud(self, msg: PointCloud2) -> None:
+         try:
+             transform = self.tf_buffer.lookup_transform(
+                 self.world_frame, msg.header.frame_id, msg.header.stamp)
+@@ -212,6 +245,7 @@ class CandidateGenerationNode(Node):
+         points_sensor = self._pointcloud2_to_numpy(msg)
+         if points_sensor.shape[0] == 0:
+             return
++        self._frame['n_raw'] = int(points_sensor.shape[0])
+ 
+         points_world = self._apply_transform(points_sensor, transform)
+ 
+@@ -239,12 +273,17 @@ class CandidateGenerationNode(Node):
+         pcd_down = pcd.voxel_down_sample(voxel_size=self.voxel_size)
+         downsample_time_ms = (time.perf_counter() - t0) * 1000.0
+         points_down = np.asarray(pcd_down.points)
++        self._frame['downsample_ms'] = downsample_time_ms
++        self._frame['n_voxel'] = int(points_down.shape[0])
+         if points_down.shape[0] < 3:
+             return
+ 
+         # 2. Grid-map 2D coarse
++        t0 = time.perf_counter()
+         coarse_mask = self._grid_coarse_filter(points_down)
+         points_coarse = points_down[coarse_mask]
++        self._frame['coarse_ms'] = (time.perf_counter() - t0) * 1000.0
++        self._frame['n_coarse'] = int(points_coarse.shape[0])
+ 
+         self.get_logger().info(
+             f'{points_down.shape[0]} pontos apos voxel -> '
+@@ -260,11 +299,7 @@ class CandidateGenerationNode(Node):
+         t0 = time.perf_counter()
+         candidates = self._grow_candidates(points_coarse)
+         pca_time_ms = (time.perf_counter() - t0) * 1000.0
+-
+-        if self.timing_csv is not None:
+-            sim_time_s = time.time() - self.t_start
+-            self.timing_csv.writerow([sim_time_s, self.n_search_points, downsample_time_ms, pca_time_ms])
+-            self.timing_csv_file.flush()
++        self._frame['pca_ms'] = pca_time_ms   # a linha do CSV e gravada em cloud_callback
+ 
+         # Filtro de limites do cenario
+         if candidates:
+@@ -279,6 +314,8 @@ class CandidateGenerationNode(Node):
+                     f'do cenario de teste (limite ±{self.limite_cenario}m)',
+                     throttle_duration_sec=5.0)
+ 
++        self._frame['n_accepted_in_bounds'] = len(candidates)
++
+         if candidates:
+             radii = [c['radius'] for c in candidates]
+             angles = [c['inclination_deg'] for c in candidates]
+@@ -414,14 +451,20 @@ class CandidateGenerationNode(Node):
+         dentro do limite. Retorna uma lista de candidatos, cada um com
+         centro, raio final (tamanho da area plana), normal e rugosidade.
+         """
++        self._grow_stats = dict(kdtree_ms=0.0, pca_loop_ms=0.0, n_pca_iter=0,
++                                n_sampled=0, n_none=0, n_rough_rej=0, n_accepted=0)
++        t_kd = time.perf_counter()
+         pcd = o3d.geometry.PointCloud()
+         pcd.points = o3d.utility.Vector3dVector(points)
+         kdtree = o3d.geometry.KDTreeFlann(pcd)
++        kdtree_ms = (time.perf_counter() - t_kd) * 1000.0
+ 
+         n = points.shape[0]
+         if n == 0:
+             return []
+ 
++        t_loop = time.perf_counter()
++        n_pca_iter = n_none = n_rough_rej = 0
+         sample_idx = np.random.choice(n, size=min(self.n_search_points, n), replace=False)
+         candidates = []
+ 
+@@ -443,6 +486,7 @@ class CandidateGenerationNode(Node):
+                 if len(idx) < min_pontos_necessarios:
+                     break  # densidade insuficiente nesse raio -- para de crescer, mantem ultimo 'best'
+ 
++                n_pca_iter += 1
+ 
+                 neighborhood = points[np.asarray(idx)]
+                 centroid = neighborhood.mean(axis=0)
+@@ -494,7 +538,15 @@ class CandidateGenerationNode(Node):
+                         'inclination_deg': angle_deg,
+                         'roughness': roughness,
+                     })
+-
++                else:
++                    n_rough_rej += 1
++            else:
++                n_none += 1   # falhou ja no raio inicial (densidade ou inclinacao)
++
++        self._grow_stats = dict(
++            kdtree_ms=kdtree_ms, pca_loop_ms=(time.perf_counter() - t_loop) * 1000.0,
++            n_pca_iter=n_pca_iter, n_sampled=len(sample_idx), n_none=n_none,
++            n_rough_rej=n_rough_rej, n_accepted=len(candidates))
+         return candidates
+ 
+     def _pose_callback(self, msg: PoseStamped) -> None:
+@@ -700,6 +752,7 @@ class CandidateGenerationNode(Node):
+         n_antes = len(self.known_areas)
+         self.known_areas.clear()
+         self._next_area_id = 0
++        self.t_reset = time.time()   # t_since_reset_s do CSV de timing comeca aqui
+         self.get_logger().info(f'known_areas resetado ({n_antes} areas descartadas)')
+         response.success = True
+         response.message = f'{n_antes} areas descartadas'

@@ -1,0 +1,132 @@
+[INFO] [1793370875.509314696] [x500_px4.x500_px4_interface]: Starting x500_px4
+[INFO] [1793370876.127803772] [x500_px4.x500_px4_interface]: x500_px4 interface initialized
+[DEBUG] [1793370882.475142693] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Takeoff_Feedback(actual_takeoff_speed=-1.035885088640498e-05, actual_takeoff_height=0.23563505709171295)
+[DEBUG] [1793370883.036402474] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Takeoff_Feedback(actual_takeoff_speed=-3.5570737964008003e-05, actual_takeoff_height=0.23562952876091003)
+[DEBUG] [1793370883.550340850] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Takeoff_Feedback(actual_takeoff_speed=-4.1702351154526696e-05, actual_takeoff_height=0.23562709987163544)
+[DEBUG] [1793370884.081087645] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Takeoff_Feedback(actual_takeoff_speed=0.24121952056884766, actual_takeoff_height=0.30220308899879456)
+[DEBUG] [1793370884.599017804] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Takeoff_Feedback(actual_takeoff_speed=0.37256932258605957, actual_takeoff_height=0.45958980917930603)
+[DEBUG] [1793370885.108214629] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Takeoff_Feedback(actual_takeoff_speed=0.43701010942459106, actual_takeoff_height=0.6569401621818542)
+[DEBUG] [1793370885.618729982] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Takeoff_Feedback(actual_takeoff_speed=0.46998876333236694, actual_takeoff_height=0.8871886134147644)
+[DEBUG] [1793370886.131697338] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Takeoff_Feedback(actual_takeoff_speed=0.48752525448799133, actual_takeoff_height=1.134962558746338)
+[DEBUG] [1793370886.640431092] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Takeoff_Feedback(actual_takeoff_speed=0.49559909105300903, actual_takeoff_height=1.3770474195480347)
+[DEBUG] [1793370887.149337600] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Takeoff_Feedback(actual_takeoff_speed=0.5003694891929626, actual_takeoff_height=1.6281795501708984)
+[DEBUG] [1793370887.657558803] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Takeoff_Feedback(actual_takeoff_speed=0.502066433429718, actual_takeoff_height=1.8749526739120483)
+[DEBUG] [1793370888.166997501] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Takeoff_Feedback(actual_takeoff_speed=0.5026006698608398, actual_takeoff_height=2.122124195098877)
+[DEBUG] [1793370888.682315714] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Takeoff_Feedback(actual_takeoff_speed=0.504016101360321, actual_takeoff_height=2.3880112171173096)
+[DEBUG] [1793370889.192240713] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Takeoff_Feedback(actual_takeoff_speed=0.5040542483329773, actual_takeoff_height=2.593700885772705)
+[DEBUG] [1793370889.701660493] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Takeoff_Feedback(actual_takeoff_speed=0.5042958855628967, actual_takeoff_height=2.8356285095214844)
+[DEBUG] [1793370890.221581348] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Takeoff_Feedback(actual_takeoff_speed=0.5049875974655151, actual_takeoff_height=3.084016799926758)
+[DEBUG] [1793370890.736355906] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Takeoff_Feedback(actual_takeoff_speed=0.5050056576728821, actual_takeoff_height=3.33237624168396)
+[DEBUG] [1793370891.246545857] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Takeoff_Feedback(actual_takeoff_speed=0.5092096328735352, actual_takeoff_height=3.581439256668091)
+[DEBUG] [1793370891.753702034] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Takeoff_Feedback(actual_takeoff_speed=0.5109645128250122, actual_takeoff_height=3.8506898880004883)
+[DEBUG] [1793370892.262065450] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Takeoff_Feedback(actual_takeoff_speed=0.5099855661392212, actual_takeoff_height=4.108325958251953)
+[DEBUG] [1793370892.775695286] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Takeoff_Feedback(actual_takeoff_speed=0.5170934796333313, actual_takeoff_height=4.367203235626221)
+[DEBUG] [1793370893.283244563] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Takeoff_Feedback(actual_takeoff_speed=0.5164245367050171, actual_takeoff_height=4.4167938232421875)
+[DEBUG] [1793370893.352098524] [x500_px4.x500_px4_interface]: Result: as2_msgs.action.Takeoff_Result(takeoff_success=True)
+[WARN] [1793370896.564327225] [x500_px4.x500_px4_interface]: Trajectory generator service not found
+[DEBUG] [1793370896.590815232] [x500_px4.x500_px4_interface]: Instance of motion reference with /x500_px4 node created
+[DEBUG] [1793370896.598741654] [x500_px4.x500_px4_interface]: Instance of motion reference with /x500_px4 node already exists
+[DEBUG] [1793370896.609839871] [x500_px4.x500_px4_interface]: Instance of motion reference with /x500_px4 node already exists
+[DEBUG] [1793370896.616257795] [x500_px4.x500_px4_interface]: Instance of motion reference with /x500_px4 node already exists
+[DEBUG] [1793370898.253627407] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.0018547293730080128, actual_distance_to_goal=6.262720108032227)
+[DEBUG] [1793370899.029326393] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.2767146825790405, actual_distance_to_goal=6.217151165008545)
+[DEBUG] [1793370899.800334884] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.5175493955612183, actual_distance_to_goal=5.894996643066406)
+[DEBUG] [1793370900.571939046] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.40131935477256775, actual_distance_to_goal=5.58526086807251)
+[DEBUG] [1793370901.339239507] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.4249912202358246, actual_distance_to_goal=5.287883758544922)
+[DEBUG] [1793370902.106226644] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.42703092098236084, actual_distance_to_goal=4.990483283996582)
+[DEBUG] [1793370902.869752252] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.42392727732658386, actual_distance_to_goal=4.648993015289307)
+[DEBUG] [1793370903.635912140] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.4249625504016876, actual_distance_to_goal=4.353506565093994)
+[DEBUG] [1793370904.355628227] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.42476001381874084, actual_distance_to_goal=4.06290864944458)
+[DEBUG] [1793370905.133812473] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.42471596598625183, actual_distance_to_goal=3.7622146606445312)
+[DEBUG] [1793370905.911634294] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.42473268508911133, actual_distance_to_goal=3.4666144847869873)
+[DEBUG] [1793370906.680145749] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.424707293510437, actual_distance_to_goal=3.1710219383239746)
+[DEBUG] [1793370907.454076321] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.4246852397918701, actual_distance_to_goal=2.880542039871216)
+[DEBUG] [1793370908.225800399] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.42466428875923157, actual_distance_to_goal=2.5798840522766113)
+[DEBUG] [1793370908.993556814] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.4246419370174408, actual_distance_to_goal=2.284337282180786)
+[DEBUG] [1793370909.759587524] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.42460811138153076, actual_distance_to_goal=1.9837151765823364)
+[DEBUG] [1793370910.533058830] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.42457905411720276, actual_distance_to_goal=1.6780242919921875)
+[DEBUG] [1793370911.300812960] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.42453786730766296, actual_distance_to_goal=1.3468846082687378)
+[DEBUG] [1793370912.074078771] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.4245190918445587, actual_distance_to_goal=1.0819915533065796)
+[DEBUG] [1793370912.790764428] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.4244997203350067, actual_distance_to_goal=1.005584478378296)
+[DEBUG] [1793370912.799565540] [x500_px4.x500_px4_interface]: Result: as2_msgs.action.GoToWaypoint_Result(go_to_success=True)
+[DEBUG] [1793370915.232686465] [x500_px4.x500_px4_interface]: Set control mode success
+[DEBUG] [1793371094.697150102] [x500_px4.x500_px4_interface]: Set control mode success
+[INFO] [1793371094.699508730] [x500_px4.x500_px4_interface]: Hover sent
+[DEBUG] [1793371102.309708403] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.05976327136158943, actual_distance_to_goal=9.688968658447266)
+[DEBUG] [1793371103.172746594] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.30828917026519775, actual_distance_to_goal=9.622014045715332)
+[DEBUG] [1793371103.944933843] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.6634964942932129, actual_distance_to_goal=9.185736656188965)
+[DEBUG] [1793371104.708689082] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.5580291152000427, actual_distance_to_goal=8.714056968688965)
+[DEBUG] [1793371105.471494245] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.5950931310653687, actual_distance_to_goal=8.304378509521484)
+[DEBUG] [1793371106.233195163] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.5950855612754822, actual_distance_to_goal=7.832530498504639)
+[DEBUG] [1793371106.997942868] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.5953201055526733, actual_distance_to_goal=7.411563396453857)
+[DEBUG] [1793371107.763411517] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.5970162153244019, actual_distance_to_goal=6.939453601837158)
+[DEBUG] [1793371108.526726040] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.5972926616668701, actual_distance_to_goal=6.524026393890381)
+[DEBUG] [1793371109.293250701] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.5979146361351013, actual_distance_to_goal=6.0437822341918945)
+[DEBUG] [1793371110.057147416] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.5984179377555847, actual_distance_to_goal=5.613300800323486)
+[DEBUG] [1793371110.819544950] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.5990243554115295, actual_distance_to_goal=5.132147789001465)
+[DEBUG] [1793371111.578853634] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.5996306538581848, actual_distance_to_goal=4.722386837005615)
+[DEBUG] [1793371112.341759007] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.6004407405853271, actual_distance_to_goal=4.232978820800781)
+[DEBUG] [1793371113.104182657] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.601307213306427, actual_distance_to_goal=3.7645180225372314)
+[DEBUG] [1793371113.868657866] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.602157711982727, actual_distance_to_goal=3.3458805084228516)
+[DEBUG] [1793371114.633513815] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.6033756732940674, actual_distance_to_goal=2.847020387649536)
+[DEBUG] [1793371115.400959031] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.6046383380889893, actual_distance_to_goal=2.4340479373931885)
+[DEBUG] [1793371116.169710095] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.6063507795333862, actual_distance_to_goal=1.9547396898269653)
+[DEBUG] [1793371116.938970693] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.6084884405136108, actual_distance_to_goal=1.5175914764404297)
+[DEBUG] [1793371117.704218427] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.GoToWaypoint_Feedback(actual_speed=0.6113589406013489, actual_distance_to_goal=1.0933446884155273)
+[DEBUG] [1793371117.787372341] [x500_px4.x500_px4_interface]: Result: as2_msgs.action.GoToWaypoint_Result(go_to_success=True)
+[DEBUG] [1793371132.138023975] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Land_Feedback(actual_land_speed=7.289710629265755e-05, actual_land_height=4.995416641235352)
+[DEBUG] [1793371133.001514823] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Land_Feedback(actual_land_speed=0.010430761612951756, actual_land_height=4.998019218444824)
+[DEBUG] [1793371133.762503315] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Land_Feedback(actual_land_speed=-0.010148151777684689, actual_land_height=4.999371528625488)
+[DEBUG] [1793371134.530534695] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Land_Feedback(actual_land_speed=-0.049707695841789246, actual_land_height=4.9760966300964355)
+[DEBUG] [1793371135.242413899] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Land_Feedback(actual_land_speed=-0.09825880080461502, actual_land_height=4.924488544464111)
+[DEBUG] [1793371136.007343213] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Land_Feedback(actual_land_speed=-0.15938374400138855, actual_land_height=4.834221363067627)
+[DEBUG] [1793371136.772594184] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Land_Feedback(actual_land_speed=-0.24588418006896973, actual_land_height=4.665615081787109)
+[DEBUG] [1793371137.535911659] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Land_Feedback(actual_land_speed=-0.3228603005409241, actual_land_height=4.465877532958984)
+[DEBUG] [1793371138.298784778] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Land_Feedback(actual_land_speed=-0.4115448296070099, actual_land_height=4.168356895446777)
+[DEBUG] [1793371139.065012901] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Land_Feedback(actual_land_speed=-0.46815919876098633, actual_land_height=3.81490159034729)
+[DEBUG] [1793371139.828800526] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Land_Feedback(actual_land_speed=-0.48683565855026245, actual_land_height=3.475497007369995)
+[DEBUG] [1793371140.592580616] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Land_Feedback(actual_land_speed=-0.4935537874698639, actual_land_height=3.086703300476074)
+[DEBUG] [1793371141.359262481] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Land_Feedback(actual_land_speed=-0.49620628356933594, actual_land_height=2.742154359817505)
+[DEBUG] [1793371142.120893409] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Land_Feedback(actual_land_speed=-0.49740248918533325, actual_land_height=2.342567205429077)
+[DEBUG] [1793371142.886091438] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Land_Feedback(actual_land_speed=-0.49720749258995056, actual_land_height=1.9963024854660034)
+[DEBUG] [1793371143.649375174] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Land_Feedback(actual_land_speed=-0.4975832998752594, actual_land_height=1.608323097229004)
+[DEBUG] [1793371144.413747442] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Land_Feedback(actual_land_speed=-0.4895840883255005, actual_land_height=1.2509139776229858)
+[DEBUG] [1793371145.181169038] [x500_px4.x500_px4_interface]: Received feedback: as2_msgs.action.Land_Feedback(actual_land_speed=-0.4501226544380188, actual_land_height=1.0196462869644165)
+[DEBUG] [1793371145.200112198] [x500_px4.x500_px4_interface]: Goal failed with status code: 6
+[SimpleMission] Inicializando ROS2 e conectando ao drone "x500_px4"...
+[SimpleMission] Posicao inicial (home) capturada: (1.7868032465537107e-10, -1.0248987138248867e-12, -0.013000195922959812)
+[SimpleMission] Armando motores...
+[SimpleMission] Ativando modo offboard...
+[SimpleMission] Decolando até 5.0 m...
+[SimpleMission] Decolagem concluída até 5.0!
+spec: ModuleSpec(name='as2_python_api.modules.motion_reference_handler_module', loader=<_frozen_importlib_external.SourceFileLoader object at 0x7fd9a04747c0>, origin='/home/developer/aerostack2_ws/src/aerostack2_ws/install/as2_python_api/lib/python3.10/site-packages/as2_python_api/modules/motion_reference_handler_module.py')
+[DEBUG] Home position capturada: (1.7868032465537107e-10, -1.0248987138248867e-12, -0.013000195922959812)
+[SimpleMission] Resetando percepcao antes da trajetoria de busca...
+[SimpleMission] Percepcao resetada: 121 areas descartadas
+[missao] Indo para o ponto inicial da hipotrocoide (6.00, 0.00)...
+[SimpleMission] Indo para posicao (6.00, 0.00, 5.00)...
+[SimpleMission] Chegou na posicao de destino!
+[missao] Iniciando varredura por hipotrocoide (duracao ~179.5s)...
+[missao] Varredura concluida.
+[missao] Log salvo em trajetoria_hipotrocoide_2026-10-30_14-34-35.csv
+[missao] Grafico salvo em trajetoria_hipotrocoide_2026-10-30_14-34-35.png
+[SimpleMission] Esperando candidato estavel (timeout 30.0s)...
+[SimpleMission] Candidato ESTAVEL recebido: (-3.26, 1.27, 0.0)
+[missao] Indo verificar area em (-3.26, 1.27)
+[SimpleMission] Indo para posicao (-3.26, 1.27, 5.00)...
+[SimpleMission] Chegou na posicao de destino!
+[DEBUG] Alvo: (-3.26, 1.27) | Pose apos go_to: (-3.2246099887636315, 1.2730422096766607, 4.850601171179835)
+[missao] Pairando 5s sobre a area candidata antes de pousar...
+[DEBUG] Pose durante hover (s=1): (-3.3048837181121558, 1.2840144044854453, 4.77616356246749)
+[DEBUG] Pose durante hover (s=2): (-3.320328882740402, 1.2860299943464868, 4.758820968452777)
+[DEBUG] Pose durante hover (s=3): (-3.3225994593681225, 1.2861920935189406, 4.755965899424673)
+[DEBUG] Pose durante hover (s=4): (-3.3219848527160676, 1.2859469413914255, 4.755257804032923)
+[DEBUG] Pose durante hover (s=5): (-3.3208454821688713, 1.2856367993479452, 4.7554030985179665)
+[missao] Pouso confirmado.
+[SimpleMission] Pousando...
+[SimpleMission] Pouso concluído!
+[DEBUG] Pose apos land: (-3.647424898621165, 1.3501657878577162, 0.1534006787217199)
+[missao] Info de pouso salva em pouso_info.json
+[SimpleMission] Garantindo desarme antes de encerrar...
+[SimpleMission] Encerrando conexão com o drone...
+[SimpleMission] Missão finalizada.
