@@ -26,7 +26,7 @@ import json
 from datetime import datetime
 
 DRONE_NAMESPACE = 'x500_px4'
-ALTURA_DECOLAGEM = 5.0
+ALTURA_DECOLAGEM = 10.0
 TEMPO_BUSCA = 30.0  # segundos esperando candidato estavel apos a varredura
 
 # ---------------- Hipotrocoide ----------------

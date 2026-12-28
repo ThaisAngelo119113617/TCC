@@ -7,8 +7,15 @@
 # Uso:
 # #   ./launch_sim_simples.bash
 
-# simulation_config="config/world_rugosidade_grossa.yaml"
-simulation_config="config/world_casas_Arvores.yaml" # ESCOLHE O MUNDO!!!!
+# simulation_config="config/world_casas_Arvores.yaml" #cenario simples # ESCOLHE O MUNDO!!!!
+#simulation_config="config/world_env1_grama.yaml"  # tres areas iguais # rugosidade fina
+#simulation_config="config/world_tres_areas_diferentes.yaml" # mesma coisa q rugosidade grossa
+ simulation_config="config/world_casas_Arvores.yaml" #world_rugosidade_grossa
+# simulation_config="config/world_casas_Arvores.yaml"
+
+
+
+
 
 drones_namespace_comma=$(python3 utils/get_drones.py -p "${simulation_config}" --sep ',')
 IFS=',' read -r -a drone_namespaces <<< "$drones_namespace_comma"

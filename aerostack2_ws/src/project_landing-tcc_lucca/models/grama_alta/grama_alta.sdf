@@ -7,7 +7,7 @@
         <geometry>
           <heightmap>
             <uri>model://grama_alta/grama_alta.png</uri>
-            <size>15 15 0.3</size>
+            <size>15 15 1.0</size>
           </heightmap>
         </geometry>
       </collision>
@@ -15,7 +15,7 @@
         <geometry>
           <heightmap>
             <uri>model://grama_alta/grama_alta.png</uri>
-            <size>15 15 0.3</size>
+            <size>15 15 1.0</size>
             <texture>
               <diffuse>model://grass_patch/materials/textures/grass_dry.png</diffuse>
               <normal>model://grass_patch/materials/textures/grass_dry.png</normal>

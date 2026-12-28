@@ -30,6 +30,6 @@ drones:
     rpy: [0.0, 1.5707, 0.0]
 objects:
   - model_name: "grama_alta_terreno"
-    model_type: "grama_alta"
+    model_type: "grama_alta_grossa"
     xyz: [0.0, 0.0, 0.0]
     rpy: [0.0, 0.0, 0.0]

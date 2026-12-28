@@ -56,14 +56,14 @@ class CandidateGenerationNode(Node):
         self.declare_parameter('world_frame', 'earth')
         self.world_frame = self.get_parameter('world_frame').value
 
-        self.declare_parameter('max_roughness', 0.10)          # metros (RMS ao plano) -- Loureiro: 0.05-0.20m
+        self.declare_parameter('max_roughness', 0.05)          # metros (RMS ao plano) -- Loureiro: 0.05-0.20m
         self.declare_parameter('grid_cell_size', 1.0)           # metros -- tamanho da celula do grid coarse
         self.declare_parameter('grid_max_height_range', 0.50)   # metros -- variacao de altura maxima aceita por celula
 
         # --- Novos parametros (Algorithm 1, Loureiro et al. 2021) ---
         self.declare_parameter('n_search_points', 50)   # quantos pontos aleatorios testar por ciclo
         self.declare_parameter('r_min', 0.3)             # raio inicial (metros)
-        self.declare_parameter('r_max', 0.8)             # raio maximo (metros)
+        self.declare_parameter('r_max', 0.9)             # raio maximo (metros)
         self.declare_parameter('r_step', 0.2)            # incremento do raio a cada iteracao
         self.declare_parameter('n_min_points', 4)        # minimo de pontos p/ aceitar tentar PCA
 
@@ -150,18 +150,18 @@ class CandidateGenerationNode(Node):
         # Zonas planas conhecidas (ground truth, gerar_heightmap_grama.py),
         # convertidas de pixel para coordenadas earth (aproximado -- ajustar
         # se a orientacao linha/coluna estiver invertida na pratica)
-        # self.ground_truth_zones = [
-        #     {'center': (-4.28,  4.28), 'size': (1.76, 1.76)},
-        #     {'center': (-3.11, -2.17), 'size': (1.76, 1.76)},
-        #     {'center': ( 3.34,  1.35), 'size': (1.76, 1.76)},
-        # ]
+        self.ground_truth_zones = [
+            {'center': (-4.28,  4.28), 'size': (1.76, 1.76)},
+            {'center': (-3.11, -2.17), 'size': (1.76, 1.76)},
+            {'center': ( 3.34,  1.35), 'size': (1.76, 1.76)},
+        ]
     
 
-        self.ground_truth_zones = [
-        {'center': (-5.5, -5.5), 'size': (2.5, 2.5), 'color': (0.0, 1.0, 0.0)},  # Zona A -- verde (aceita)
-        {'center': (6.0, 0.0),   'size': (1.0, 1.0), 'color': (0.0, 1.0, 0.0)},  # Zona B -- verde (aceita)
-        {'center': (0.0, -6.0),  'size': (1.0, 1.0), 'color': (1.0, 0.0, 0.0)},  # Zona C -- vermelha (deve ser rejeitada)
-          ]
+        # self.ground_truth_zones = [
+        # {'center': (-5.5, -5.5), 'size': (2.5, 2.5), 'color': (0.0, 1.0, 0.0)},  # Zona A -- verde (aceita)
+        # {'center': (6.0, 0.0),   'size': (1.0, 1.0), 'color': (0.0, 1.0, 0.0)},  # Zona B -- verde (aceita)
+        # {'center': (0.0, -6.0),  'size': (1.0, 1.0), 'color': (1.0, 0.0, 0.0)},  # Zona C -- vermelha (deve ser rejeitada)
+        #   ]
         # Publica o contorno periodicamente (garante visibilidade mesmo se
         # o RViz conectar depois do primeiro frame)
         self.create_timer(2.0, self._publish_ground_truth_zones)
